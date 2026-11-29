@@ -2,6 +2,7 @@ using System;
 using Assets.Scripts.EventBuses;
 using Blueprints_arquitectura_Dani_.Runtime;
 using EventBuses;
+using UnityEditor.Experimental.GraphView;
 using UnityEngine;
 
 public class BlueprintsEventsOAD : MonoBehaviour
@@ -23,8 +24,18 @@ public class BlueprintsEventsOAD : MonoBehaviour
     private void Start()
     {
         BlueprintsEventManager.Instance.ChangeNpcState += NpcChangeState;
+        eventBus.Subscribe<OnDialogueEventTriggered>(OnDialogueEventTrigger);
+            
     }
-    
+
+    private void OnDialogueEventTrigger(OnDialogueEventTriggered obj)
+    {
+        Debug.Log("OnDialogueEventTriggered");
+        BlueprintsEventManager.Instance.DialogueEventTrigger(obj.EventName);
+        BlueprintsEventManager.Instance.Raise(NodeTypes.OnDialogueEventTrigger,null);
+    }
+
+
     private void OnDisable()
     {
         BlueprintsEventManager.Instance.ChangeNpcState -= NpcChangeState;
@@ -35,5 +46,7 @@ public class BlueprintsEventsOAD : MonoBehaviour
         Debug.Log("NpcChangeState");
         eventBus.Publish(new OnNPCStateChangedEvent(npc_id, state));
     }
+
+    
     
 }

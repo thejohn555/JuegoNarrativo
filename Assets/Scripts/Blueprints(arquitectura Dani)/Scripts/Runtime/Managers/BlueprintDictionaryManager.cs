@@ -29,7 +29,8 @@ namespace Blueprints_arquitectura_Dani_.Runtime.Managers
         public Dictionary <string, List<RuntimeNodeGroup>> interactDictionary = new ();
         public Dictionary <string,List<RuntimeNodeGroup>> npcDictionary = new ();
         public List<RuntimeNodeGroup> itemCollectedGroups = new();
-        [FormerlySerializedAs("dialogueEndDictionary")] public  List<RuntimeNodeGroup> dialogueEndList = new ();
+        public  List<RuntimeNodeGroup> dialogueEndList = new ();
+        public  List<RuntimeNodeGroup> dialogueEventTrigger = new ();
         void RebuildDictionary()
         {
             nodeDictionary[NodeTypes.Trigger] = (triggerObjects, typeof(TriggerEnterRelay));
@@ -110,6 +111,9 @@ namespace Blueprints_arquitectura_Dani_.Runtime.Managers
                     break;
                 case NodeTypes.OnDialogueEnd:
                     dialogueEndList.Add(group);
+                    break;
+                case NodeTypes.OnDialogueEventTrigger:
+                    dialogueEventTrigger.Add(group);
                     break;
             }
         }
