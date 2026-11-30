@@ -2577,6 +2577,10 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 704958490098690381, guid: 508086dc3d285d845afebdf09c8b6cca, type: 3}
+      propertyPath: walkableMargin
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 704958490098690381, guid: 508086dc3d285d845afebdf09c8b6cca, type: 3}
       propertyPath: scalePoints.Array.size
       value: 2
       objectReference: {fileID: 0}
