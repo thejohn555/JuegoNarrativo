@@ -19,6 +19,113 @@ MonoBehaviour:
     RefIds:
     - rid: -2
       type: {class: , ns: , asm: }
+    - rid: 596063541717368934
+      type: {class: UserNodeModelImp, ns: Unity.GraphToolkit.Editor.Implementation, asm: UnityEditor.GraphToolkitModule}
+      data:
+        m_Guid:
+          m_Value0: 768171361193188185
+          m_Value1: 15155506434238795440
+        m_HashGuid:
+          serializedVersion: 2
+          Hash: 595b8c76c817a90ab04ef3fbcd2c53d2
+        m_Version: 2
+        m_Position: {x: 41.6, y: 340.74408}
+        m_Title: 
+        m_Tooltip: 
+        m_NodePreviewModel:
+          rid: -2
+        m_State: 0
+        m_InputConstantsById:
+          m_KeyList:
+          - Event Name
+          m_ValueList:
+          - rid: 596063541717368936
+        m_InputPortInfos:
+          expandedPortsById:
+            m_KeyList: []
+            m_ValueList: 
+        m_OutputPortInfos:
+          expandedPortsById:
+            m_KeyList: []
+            m_ValueList: 
+        m_Collapsed: 0
+        m_CurrentModeIndex: 0
+        m_ElementColor:
+          m_Color: {r: 0, g: 0, b: 0, a: 0}
+          m_HasUserColor: 0
+        m_Node:
+          rid: 596063541717368937
+    - rid: 596063541717368935
+      type: {class: WireModel, ns: Unity.GraphToolkit.Editor, asm: UnityEditor.GraphToolkitModule}
+      data:
+        m_Guid:
+          m_Value0: 1512600602948003420
+          m_Value1: 17935037763142898667
+        m_HashGuid:
+          serializedVersion: 2
+          Hash: 5ce6c1f93bd6fd14eb535959d20de6f8
+        m_Version: 2
+        m_FromPortReference:
+          m_NodeModelGuid:
+            m_Value0: 14670137993705616291
+            m_Value1: 1585175185998844101
+          m_NodeModelHashGuid:
+            serializedVersion: 2
+            Hash: a3f3c890c7cc96cbc59039dc6eacff15
+          m_UniqueId: Out
+          m_PortDirection: 2
+          m_PortOrientation: 0
+          m_Title: Out
+        m_ToPortReference:
+          m_NodeModelGuid:
+            m_Value0: 768171361193188185
+            m_Value1: 15155506434238795440
+          m_NodeModelHashGuid:
+            serializedVersion: 2
+            Hash: 595b8c76c817a90ab04ef3fbcd2c53d2
+          m_UniqueId: In
+          m_PortDirection: 1
+          m_PortOrientation: 0
+          m_Title: In
+    - rid: 596063541717368936
+      type: {class: 'Constant`1[[System.String, mscorlib]]', ns: Unity.GraphToolkit.Editor, asm: UnityEditor.GraphToolkitModule}
+      data:
+        m_Value: holaa
+    - rid: 596063541717368937
+      type: {class: EventNode, ns: DialogueGraph.Editor, asm: Assembly-CSharp-Editor}
+      data: 
+    - rid: 596063541717368938
+      type: {class: WireModel, ns: Unity.GraphToolkit.Editor, asm: UnityEditor.GraphToolkitModule}
+      data:
+        m_Guid:
+          m_Value0: 14870560238020200214
+          m_Value1: 5829237343635782601
+        m_HashGuid:
+          serializedVersion: 2
+          Hash: 16073eb6bfd75ecec93bdaba7a9ce550
+        m_Version: 2
+        m_FromPortReference:
+          m_NodeModelGuid:
+            m_Value0: 768171361193188185
+            m_Value1: 15155506434238795440
+          m_NodeModelHashGuid:
+            serializedVersion: 2
+            Hash: 595b8c76c817a90ab04ef3fbcd2c53d2
+          m_UniqueId: Out
+          m_PortDirection: 2
+          m_PortOrientation: 0
+          m_Title: Out
+        m_ToPortReference:
+          m_NodeModelGuid:
+            m_Value0: 6545104422777354083
+            m_Value1: 15460188415331500230
+          m_NodeModelHashGuid:
+            serializedVersion: 2
+            Hash: 63777b89cbe1d45ac68071c0739f8dd6
+          m_UniqueId: In
+          m_PortDirection: 1
+          m_PortOrientation: 0
+          m_Title: In
     - rid: 1425812137612411048
       type: {class: GraphModelImp, ns: Unity.GraphToolkit.Editor.Implementation, asm: UnityEditor.GraphToolkitModule}
       data:
@@ -40,6 +147,7 @@ MonoBehaviour:
         - rid: 1425812170914136179
         - rid: 1425812170914136187
         - rid: 1425812170914136196
+        - rid: 596063541717368934
         m_GraphWireModels:
         - rid: 1425812170914136144
         - rid: 1425812170914136168
@@ -49,7 +157,8 @@ MonoBehaviour:
         - rid: 1425812170914136202
         - rid: 1425812170914136203
         - rid: 1425812170914136204
-        - rid: 3762294161908170906
+        - rid: 596063541717368935
+        - rid: 596063541717368938
         m_GraphStickyNoteModels: []
         m_GraphPlacematModels: []
         m_GraphVariableModels: []
@@ -60,9 +169,9 @@ MonoBehaviour:
         m_LastKnownBounds:
           serializedVersion: 2
           x: -476
-          y: 283.2
+          y: 209.6
           width: 2585.6
-          height: 391.2
+          height: 464.80002
         m_GraphElementMetaData:
         - m_Guid:
             m_Value0: 3267458076812115994
@@ -209,13 +318,29 @@ MonoBehaviour:
           m_Category: 2
           m_Index: 7
         - m_Guid:
-            m_Value0: 9439969098468273890
-            m_Value1: 1561536218065426972
+            m_Value0: 768171361193188185
+            m_Value1: 15155506434238795440
           m_HashGuid:
             serializedVersion: 2
-            Hash: e2aedd44e18101831c5ab2bdeab0ab15
+            Hash: 595b8c76c817a90ab04ef3fbcd2c53d2
+          m_Category: 0
+          m_Index: 10
+        - m_Guid:
+            m_Value0: 1512600602948003420
+            m_Value1: 17935037763142898667
+          m_HashGuid:
+            serializedVersion: 2
+            Hash: 5ce6c1f93bd6fd14eb535959d20de6f8
           m_Category: 2
           m_Index: 8
+        - m_Guid:
+            m_Value0: 14870560238020200214
+            m_Value1: 5829237343635782601
+          m_HashGuid:
+            serializedVersion: 2
+            Hash: 16073eb6bfd75ecec93bdaba7a9ce550
+          m_Category: 2
+          m_Index: 9
         m_EntryPoint:
           rid: 1425812160581468160
         m_Graph:
@@ -534,7 +659,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: e44f277e3ebb92ad45bb6065b5ab5fbc
         m_Version: 2
-        m_Position: {x: 1348.6666, y: 324.25204}
+        m_Position: {x: 1392.0421, y: 209.51726}
         m_Title: 
         m_Tooltip: 
         m_NodePreviewModel:
@@ -1001,38 +1126,6 @@ MonoBehaviour:
           m_NodeModelHashGuid:
             serializedVersion: 2
             Hash: ffab3c03e93d55858ba16f4ce398a982
-          m_UniqueId: In
-          m_PortDirection: 1
-          m_PortOrientation: 0
-          m_Title: In
-    - rid: 3762294161908170906
-      type: {class: WireModel, ns: Unity.GraphToolkit.Editor, asm: UnityEditor.GraphToolkitModule}
-      data:
-        m_Guid:
-          m_Value0: 9439969098468273890
-          m_Value1: 1561536218065426972
-        m_HashGuid:
-          serializedVersion: 2
-          Hash: e2aedd44e18101831c5ab2bdeab0ab15
-        m_Version: 2
-        m_FromPortReference:
-          m_NodeModelGuid:
-            m_Value0: 14670137993705616291
-            m_Value1: 1585175185998844101
-          m_NodeModelHashGuid:
-            serializedVersion: 2
-            Hash: a3f3c890c7cc96cbc59039dc6eacff15
-          m_UniqueId: Out
-          m_PortDirection: 2
-          m_PortOrientation: 0
-          m_Title: Out
-        m_ToPortReference:
-          m_NodeModelGuid:
-            m_Value0: 6545104422777354083
-            m_Value1: 15460188415331500230
-          m_NodeModelHashGuid:
-            serializedVersion: 2
-            Hash: 63777b89cbe1d45ac68071c0739f8dd6
           m_UniqueId: In
           m_PortDirection: 1
           m_PortOrientation: 0
