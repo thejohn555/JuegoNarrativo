@@ -35,6 +35,7 @@ namespace ItemFactory
     public sealed class DoorFactoryTypeOptions : FactoryTypeOptions
     {
         private int destinationSceneIndex = -1;
+        private int orientation;
 
         public override Type ComponentType => typeof(Interactives.Door);
 
@@ -42,6 +43,7 @@ namespace ItemFactory
         {
             EditorGUILayout.LabelField("Door Settings", EditorStyles.boldLabel);
             destinationSceneIndex = EditorGUILayout.IntField("Destination scene index", destinationSceneIndex);
+            orientation = EditorGUILayout.IntSlider("Orientation", orientation, -1, 0);
             EditorGUILayout.HelpBox(
                 "Enter the destination scene's build index.",
                 MessageType.Info);
@@ -70,6 +72,8 @@ namespace ItemFactory
                 SerializedObject serializedDoor = new SerializedObject(door);
                 SerializedProperty destinationProperty =
                     serializedDoor.FindProperty("<DestinationScenePath>k__BackingField");
+                SerializedProperty orientationProperty =
+                    serializedDoor.FindProperty("<Orientation>k__BackingField");
                 if (destinationProperty != null)
                 {
                     Undo.RecordObject(door, "Set door destination scene");
@@ -80,6 +84,18 @@ namespace ItemFactory
                 else
                 {
                     Debug.LogWarning("Factory: Door.DestinationScenePath was not found.", door);
+                }
+
+                if (orientationProperty != null)
+                {
+                    Undo.RecordObject(door, "Set door orientation");
+                    orientationProperty.intValue = orientation;
+                    serializedDoor.ApplyModifiedProperties();
+                    EditorUtility.SetDirty(door);
+                }
+                else
+                {
+                    Debug.LogWarning("Factory: Door.Orientation was not found.", door);
                 }
             }
 
@@ -101,7 +117,7 @@ namespace ItemFactory
     {
         private bool includeInNodeGraph;
 
-        public override Type ComponentType => typeof(Interactives.Trigger);
+        public override Type ComponentType => null;
         public override void DrawOptions()
         {
             includeInNodeGraph = EditorGUILayout.Toggle("Include in NodeGraph", includeInNodeGraph);
