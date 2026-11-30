@@ -12,6 +12,7 @@ public enum NodeTypes
     ReferenceTrigger,
     OnItemColleted, // este no se autogenere
     OnDialogueEnd, //este tampoco se autogenera
+    OnDialogueEventTrigger,//este tampoco se autogenera
 }
 
 namespace Blueprints_arquitectura_Dani_.Runtime

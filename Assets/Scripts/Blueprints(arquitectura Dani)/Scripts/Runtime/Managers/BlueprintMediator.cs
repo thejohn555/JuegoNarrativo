@@ -10,6 +10,7 @@ namespace Blueprints_arquitectura_Dani_.Runtime
         public string LastGuidPick { get; private set; }
         public string LastNpcState { get;private set; }
         private BlueprintsEventManager subscribedEventManager;
+        public string LasDialogueEventid { get; private set; } = "";
 
         private void Awake()
         {
@@ -41,6 +42,12 @@ namespace Blueprints_arquitectura_Dani_.Runtime
 
             subscribedEventManager = eventManager;
             subscribedEventManager.OnGetLastGuid += InstanceOnOnGetLastGuid;
+            eventManager.OnDialogueEventTrigger += GetLastEventId;
+        }
+
+        private void GetLastEventId(string obj)
+        {
+            LasDialogueEventid = obj;
         }
 
         private void OnDisable()
