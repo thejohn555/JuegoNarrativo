@@ -57,6 +57,12 @@ public class DialogueManager : Singleton<DialogueManager>
     {
         currentNode = currentGraph.GetNodeByID(nodeID);
 
+        if (string.IsNullOrEmpty(nodeID) || currentNode == null)
+        {
+            EndDialogue();
+            return;
+        }
+
         if (currentNode.IsEventNode)
         {
             if (!string.IsNullOrEmpty(currentNode.EventName))
@@ -65,12 +71,6 @@ public class DialogueManager : Singleton<DialogueManager>
             }
 
             AdvanceToNextNode();
-            return;
-        }
-
-        if (string.IsNullOrEmpty(nodeID) || currentNode == null)
-        {
-            EndDialogue();
             return;
         }
 
