@@ -1,58 +1,58 @@
 fileFormatVersion: 2
-guid: f53e0151651b07244bb224d8263aeee3
+guid: 9f824ba77aa30d448aa519f3814ee1c1
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 6346296719739366700
-    second: spritesheet (1) (1)_0
+      213: 3810087438869836643
+    second: Walk_Conan_0
   - first:
-      213: -649400620817790970
-    second: spritesheet (1) (1)_1
+      213: -1108084255620275876
+    second: Walk_Conan_1
   - first:
-      213: -333915327479120876
-    second: spritesheet (1) (1)_2
+      213: 666242676994784569
+    second: Walk_Conan_2
   - first:
-      213: 2372014148062875533
-    second: spritesheet (1) (1)_3
+      213: 5886812107904257713
+    second: Walk_Conan_3
   - first:
-      213: 3263234673344719694
-    second: spritesheet (1) (1)_4
+      213: 2128869749967366563
+    second: Walk_Conan_4
   - first:
-      213: -238474547471951950
-    second: spritesheet (1) (1)_5
+      213: -7732983049785092449
+    second: Walk_Conan_5
   - first:
-      213: 2312226574889587629
-    second: spritesheet (1) (1)_6
+      213: -5008234404638420196
+    second: Walk_Conan_6
   - first:
-      213: 4922690364232173798
-    second: spritesheet (1) (1)_7
+      213: 4675292101020294525
+    second: Walk_Conan_7
   - first:
-      213: -7750813965641283808
-    second: spritesheet (1) (1)_8
+      213: 806597694263884848
+    second: Walk_Conan_8
   - first:
-      213: -7442751751997253784
-    second: spritesheet (1) (1)_9
+      213: 3940444493642628243
+    second: Walk_Conan_9
   - first:
-      213: -1415145090909644501
-    second: spritesheet (1) (1)_10
+      213: 7914647997407946449
+    second: Walk_Conan_10
   - first:
-      213: -7432962223677020034
-    second: spritesheet (1) (1)_11
+      213: 7818127677229108715
+    second: Walk_Conan_11
   - first:
-      213: 3466109180342178100
-    second: spritesheet (1) (1)_12
+      213: 5394786224369828439
+    second: Walk_Conan_12
   - first:
-      213: -726163701677948789
-    second: spritesheet (1) (1)_13
+      213: -3055390268244413631
+    second: Walk_Conan_13
   - first:
-      213: 7133998551007046609
-    second: spritesheet (1) (1)_14
+      213: -4880601167686890377
+    second: Walk_Conan_14
   - first:
-      213: -1423575587117422701
-    second: spritesheet (1) (1)_15
+      213: 3044260345019389025
+    second: Walk_Conan_15
   - first:
-      213: 3057799402622806849
-    second: spritesheet (1) (1)_16
+      213: 6040049858698642726
+    second: Walk_Conan_16
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -150,11 +150,11 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: spritesheet (1) (1)_0
+      name: Walk_Conan_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 1088
+        y: 1629
         width: 335
         height: 543
       alignment: 0
@@ -165,18 +165,18 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c2daa431e33921850800000000000000
-      internalID: 6346296719739366700
+      spriteID: 363b305c65620e430800000000000000
+      internalID: 3810087438869836643
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spritesheet (1) (1)_1
+      name: Walk_Conan_1
       rect:
         serializedVersion: 2
         x: 335
-        y: 1088
+        y: 1629
         width: 335
         height: 543
       alignment: 0
@@ -187,18 +187,18 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 608cc37739ddcf6f0800000000000000
-      internalID: -649400620817790970
+      spriteID: c51ec8a8d3b4f90f0800000000000000
+      internalID: -1108084255620275876
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spritesheet (1) (1)_2
+      name: Walk_Conan_2
       rect:
         serializedVersion: 2
         x: 670
-        y: 1088
+        y: 1629
         width: 335
         height: 543
       alignment: 0
@@ -209,18 +209,18 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 41c7c8067c1bd5bf0800000000000000
-      internalID: -333915327479120876
+      spriteID: 93dba705f28fe3900800000000000000
+      internalID: 666242676994784569
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spritesheet (1) (1)_3
+      name: Walk_Conan_3
       rect:
         serializedVersion: 2
         x: 1005
-        y: 1088
+        y: 1629
         width: 335
         height: 543
       alignment: 0
@@ -231,62 +231,18 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d8f0d79dc461be020800000000000000
-      internalID: 2372014148062875533
+      spriteID: 1be0a172c6822b150800000000000000
+      internalID: 5886812107904257713
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spritesheet (1) (1)_4
-      rect:
-        serializedVersion: 2
-        x: 1340
-        y: 1088
-        width: 335
-        height: 543
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e4b237365a6594d20800000000000000
-      internalID: 3263234673344719694
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: spritesheet (1) (1)_5
-      rect:
-        serializedVersion: 2
-        x: 1675
-        y: 1088
-        width: 335
-        height: 543
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2b756fd99a4c0bcf0800000000000000
-      internalID: -238474547471951950
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: spritesheet (1) (1)_6
+      name: Walk_Conan_4
       rect:
         serializedVersion: 2
         x: 0
-        y: 545
+        y: 1086
         width: 335
         height: 543
       alignment: 0
@@ -297,18 +253,18 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: da31384b1dda61020800000000000000
-      internalID: 2312226574889587629
+      spriteID: 3a921e322c34b8d10800000000000000
+      internalID: 2128869749967366563
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spritesheet (1) (1)_7
+      name: Walk_Conan_5
       rect:
         serializedVersion: 2
         x: 335
-        y: 545
+        y: 1086
         width: 335
         height: 543
       alignment: 0
@@ -319,18 +275,18 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 6e80c430ec8e05440800000000000000
-      internalID: 4922690364232173798
+      spriteID: f96517723eceea490800000000000000
+      internalID: -7732983049785092449
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spritesheet (1) (1)_8
+      name: Walk_Conan_6
       rect:
         serializedVersion: 2
         x: 670
-        y: 545
+        y: 1086
         width: 335
         height: 543
       alignment: 0
@@ -341,18 +297,18 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 02780d983c39f6490800000000000000
-      internalID: -7750813965641283808
+      spriteID: c1313aff75d2f7ab0800000000000000
+      internalID: -5008234404638420196
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spritesheet (1) (1)_9
+      name: Walk_Conan_7
       rect:
         serializedVersion: 2
         x: 1005
-        y: 545
+        y: 1086
         width: 335
         height: 543
       alignment: 0
@@ -363,40 +319,18 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 86799c607b806b890800000000000000
-      internalID: -7442751751997253784
+      spriteID: d7d11862569f1e040800000000000000
+      internalID: 4675292101020294525
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spritesheet (1) (1)_10
-      rect:
-        serializedVersion: 2
-        x: 1340
-        y: 545
-        width: 335
-        height: 543
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b2951be99056c5ce0800000000000000
-      internalID: -1415145090909644501
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: spritesheet (1) (1)_11
+      name: Walk_Conan_8
       rect:
         serializedVersion: 2
         x: 0
-        y: 2
+        y: 543
         width: 335
         height: 543
       alignment: 0
@@ -407,18 +341,18 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e7865d43d30d8d890800000000000000
-      internalID: -7432962223677020034
+      spriteID: 03c7f33545c913b00800000000000000
+      internalID: 806597694263884848
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spritesheet (1) (1)_12
+      name: Walk_Conan_9
       rect:
         serializedVersion: 2
         x: 335
-        y: 2
+        y: 543
         width: 335
         height: 543
       alignment: 0
@@ -429,18 +363,18 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 431140f6fe71a1030800000000000000
-      internalID: 3466109180342178100
+      spriteID: 39c76bcb3654fa630800000000000000
+      internalID: 3940444493642628243
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spritesheet (1) (1)_13
+      name: Walk_Conan_10
       rect:
         serializedVersion: 2
         x: 670
-        y: 2
+        y: 543
         width: 335
         height: 543
       alignment: 0
@@ -451,18 +385,18 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b8004b0f5f52ce5f0800000000000000
-      internalID: -726163701677948789
+      spriteID: 1d6e1c78b6a76dd60800000000000000
+      internalID: 7914647997407946449
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spritesheet (1) (1)_14
+      name: Walk_Conan_11
       rect:
         serializedVersion: 2
         x: 1005
-        y: 2
+        y: 543
         width: 335
         height: 543
       alignment: 0
@@ -473,18 +407,18 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 1db2de472ed010360800000000000000
-      internalID: 7133998551007046609
+      spriteID: bed04e143b19f7c60800000000000000
+      internalID: 7818127677229108715
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: spritesheet (1) (1)_15
+      name: Walk_Conan_12
       rect:
         serializedVersion: 2
-        x: 1340
-        y: 2
+        x: 0
+        y: 0
         width: 335
         height: 543
       alignment: 0
@@ -495,8 +429,74 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 397a2f2cb817e3ce0800000000000000
-      internalID: -1423575587117422701
+      spriteID: 7520cbefc712eda40800000000000000
+      internalID: 5394786224369828439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Conan_13
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 0
+        width: 335
+        height: 543
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1433b1b3db21995d0800000000000000
+      internalID: -3055390268244413631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Conan_14
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 0
+        width: 335
+        height: 543
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c8aa5b81f944cb0800000000000000
+      internalID: -4880601167686890377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_Conan_15
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 0
+        width: 335
+        height: 543
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16450b497a26f3a20800000000000000
+      internalID: 3044260345019389025
       vertices: []
       indices: 
       edges: []
@@ -505,7 +505,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 498ac2f09ea594046a47fa988502adb9
+    spriteID: d82022720a81cc241b0d8e23d9cd0861
     internalID: 0
     vertices: []
     indices: 
@@ -515,24 +515,24 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":3.0},"gridSpriteSize":{"x":335.0,"y":543.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":4.0},"gridSpriteSize":{"x":335.0,"y":543.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      spritesheet (1) (1)_0: 6346296719739366700
-      spritesheet (1) (1)_1: -649400620817790970
-      spritesheet (1) (1)_10: -1415145090909644501
-      spritesheet (1) (1)_11: -7432962223677020034
-      spritesheet (1) (1)_12: 3466109180342178100
-      spritesheet (1) (1)_13: -726163701677948789
-      spritesheet (1) (1)_14: 7133998551007046609
-      spritesheet (1) (1)_15: -1423575587117422701
-      spritesheet (1) (1)_2: -333915327479120876
-      spritesheet (1) (1)_3: 2372014148062875533
-      spritesheet (1) (1)_4: 3263234673344719694
-      spritesheet (1) (1)_5: -238474547471951950
-      spritesheet (1) (1)_6: 2312226574889587629
-      spritesheet (1) (1)_7: 4922690364232173798
-      spritesheet (1) (1)_8: -7750813965641283808
-      spritesheet (1) (1)_9: -7442751751997253784
+      Walk_Conan_0: 3810087438869836643
+      Walk_Conan_1: -1108084255620275876
+      Walk_Conan_10: 7914647997407946449
+      Walk_Conan_11: 7818127677229108715
+      Walk_Conan_12: 5394786224369828439
+      Walk_Conan_13: -3055390268244413631
+      Walk_Conan_14: -4880601167686890377
+      Walk_Conan_15: 3044260345019389025
+      Walk_Conan_2: 666242676994784569
+      Walk_Conan_3: 5886812107904257713
+      Walk_Conan_4: 2128869749967366563
+      Walk_Conan_5: -7732983049785092449
+      Walk_Conan_6: -5008234404638420196
+      Walk_Conan_7: 4675292101020294525
+      Walk_Conan_8: 806597694263884848
+      Walk_Conan_9: 3940444493642628243
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
