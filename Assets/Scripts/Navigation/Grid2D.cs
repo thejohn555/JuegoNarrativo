@@ -28,7 +28,7 @@ public class Grid2D : MonoBehaviour
 
     [Header("Character Size")]
     [Min(0)]
-    [SerializeField] private int walkableMargin = 1;
+    [SerializeField] private float walkableMargin = 1;
     
     [Header("Debug")]
     [SerializeField] private bool showGrid = true;
@@ -188,6 +188,8 @@ public class Grid2D : MonoBehaviour
         if (walkableMargin <= 0)
             return;
 
+        int marginInCells = Mathf.CeilToInt(walkableMargin);
+
         // Guardamos el estado original para evitar
         // que las modificaciones se afecten entre sí.
         bool[,] originalWalkable = new bool[gridSizeX, gridSizeY];
@@ -208,12 +210,12 @@ public class Grid2D : MonoBehaviour
                     continue;
 
                 // Comprobamos las celdas alrededor.
-                for (int offsetX = -walkableMargin;
-                     offsetX <= walkableMargin;
+                for (int offsetX = -marginInCells;
+                     offsetX <= marginInCells;
                      offsetX++)
                 {
-                    for (int offsetY = -walkableMargin;
-                         offsetY <= walkableMargin;
+                    for (int offsetY = -marginInCells;
+                         offsetY <= marginInCells;
                          offsetY++)
                     {
                         int checkX = x + offsetX;

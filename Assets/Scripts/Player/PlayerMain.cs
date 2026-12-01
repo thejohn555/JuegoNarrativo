@@ -1,4 +1,6 @@
+using System;
 using EventBuses;
+using Managers;
 using UnityEngine;
 
 namespace Player
@@ -21,6 +23,15 @@ namespace Player
             EventBus=inputReader.EventBus;
             Cam = Camera.main;
             MovementSystem = GetComponent<PlayerMovementSystem>();
+        }
+
+        private void Start()
+        {
+            transform.position = SceneGameManager.Instance.SavedPosition;
+            if (SceneGameManager.Instance.SavedOrientation == -1)
+            {
+                transform.eulerAngles += new Vector3(0f, 0f, 180f);
+            }
         }
     }
 }

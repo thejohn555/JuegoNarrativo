@@ -11,11 +11,20 @@ namespace Managers
 {
     public class SceneGameManager:Singleton<SceneGameManager>
     {
+        public Vector3 SavedPosition{get; private set;} = new Vector3(-13.13f,-3.11f,0f);
+        public int SavedOrientation{get; private set;}
         [SerializeField] EventBusSO eventBus;
         [SerializeField] NPC Kidnapper;
-        public void SwapScene(int index)
+        public void SwapScene(Door door)
         {
-            SceneManager.LoadScene(index);
+            SavedPosition = door.transform.position;
+            SavedOrientation = door.Orientation;
+            SceneManager.LoadScene(door.DestinationScenePath);
+        }
+
+        public void SwapScene(int Index)
+        {
+            SceneManager.LoadScene(Index);
         }
 
         private void OnEnable()
