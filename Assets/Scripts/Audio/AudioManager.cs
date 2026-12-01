@@ -14,14 +14,12 @@ public class AudioManager : Singleton<AudioManager>
     //source
     private AudioSource MusicSource;
 
-    private AudioSource AmbienceSource;
 
     public override void Awake()
     {
         base.Awake();
 
         MusicSource = transform.Find("MusicSource").GetComponent<AudioSource>();
-        AmbienceSource = transform.Find("AmbienceSource").GetComponent<AudioSource>();
     }
 
     private void Start()

@@ -1,0 +1,22 @@
+//(auto generado) No editar a mano.
+using System;
+using Unity.GraphToolkit.Editor;
+namespace Blueprints_arquitectura_Dani_.Editor.Blueprints_arquitectura_Dani_.Editor.Nodes.Generated
+{
+    [Serializable]
+    [Node(categoryPath:"Nodes/Daniel/Nodes/References/Npc")]
+    public class Ref_Npc_Daniel_Bartender : ReferenceNode
+    { public override string Key => "Bartender"; }
+    [Serializable]
+    [Node(categoryPath:"Nodes/Daniel/Nodes/References/Npc")]
+    public class Ref_Npc_Daniel_Players : ReferenceNode
+    { public override string Key => "Players"; }
+    [Serializable]
+    [Node(categoryPath:"Nodes/Daniel/Nodes/References/Npc")]
+    public class Ref_Npc_Daniel_BartenderTestFelipe : ReferenceNode
+    { public override string Key => "BartenderTestFelipe"; }
+    [Serializable]
+    [Node(categoryPath:"Nodes/Daniel/Nodes/References/Npc")]
+    public class Ref_Npc_Daniel_Kidnapper : ReferenceNode
+    { public override string Key => "Kidnapper"; }
+}
