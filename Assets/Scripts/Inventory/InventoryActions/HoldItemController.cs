@@ -9,7 +9,7 @@ public class HeldItemController : MonoBehaviour
 {
     public static HeldItemController Instance { get; private set; }
 
-    [SerializeField] private Canvas canvas; // opcional, si no se asigna se busca solo
+    [SerializeField] private Canvas canvas;
     [SerializeField] private Vector2 iconSize = new Vector2(64, 64);
 
     [Header("Inputs")]

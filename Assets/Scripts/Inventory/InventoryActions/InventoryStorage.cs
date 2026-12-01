@@ -2,10 +2,10 @@ using System;
 using UnityEngine;
 
 // Los datos de los ítems del inventario y las operaciones sobre ellos (leer, mover, colocar, vaciar).
-// No conoce la UI: avisa con el evento Changed y el InventoryManager repinta.
+// Avisa con el evento Changed y el InventoryManager repinta.
 public class InventoryStorage : MonoBehaviour
 {
-    public InventoryItem[] items = new InventoryItem[0];
+    private InventoryItem[] items = Array.Empty<InventoryItem>();
     public event Action Changed;
     public int Count => items.Length;
     public InventoryItem[] Items => items; //Lectura de la UI
@@ -86,7 +86,7 @@ public class InventoryStorage : MonoBehaviour
     }
     
     // Índice del primer slot libre, o -1 si está lleno
-    public int FindFirstEmpty()
+    private int FindFirstEmpty()
     {
         for (int i = 0; i < items.Length; i++)
         {

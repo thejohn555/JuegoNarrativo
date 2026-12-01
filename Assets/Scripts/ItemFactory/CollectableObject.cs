@@ -15,13 +15,19 @@ namespace Interactives
         [Header("Crafting Ingredients (Opcional)")]
         public GameObject ingredientA;
         public GameObject ingredientB;
-
+        
         [HideInInspector] public Sprite itemIcon;
+        
+        [Header("Inventory Info (Opcional)")]
+        [TextArea(2, 4)]
+        public string itemDescription;
+        
         
         public override void Interact(GameObject interactor)
         {
             Debug.Log("Se ha interactuado con el objeto");
             Cursor.SetCursor(null, Vector2.zero, CursorMode.Auto);
+            
             if (InventoryManager.Instance == null)
             {
                 Debug.LogWarning("No se encontró ningún InventoryManager activo en la escena.");
