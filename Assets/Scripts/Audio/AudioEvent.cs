@@ -1,3 +1,4 @@
+using Assets.Scripts.EventBuses;
 using Audio.Enums;
 using EventBuses;
 using System;
@@ -7,13 +8,15 @@ using UnityEngine;
 
 [CreateAssetMenu(fileName = "AudioEvent", menuName = "Scriptable Objects/Audio Scriptable Object/AudioEvent")]
 public class AudioEvent : ScriptableObject
-{ 
+{
+    [SerializeField] private EventBusSO eventBus;
     [SerializeField] private List<SFXID> sfx;
     [SerializeField] private SoundOptions soundOptions;
     [SerializeField] private VarOptions varOptions;
     [SerializeField] private bool loop;
     [SerializeField] private bool usingAudioBank;
     [SerializeField] private AudioBankID bankType;
+    [SerializeField] private bool playOnAwake;
 
     private int varValue = 0;
     private Dictionary<int, List<AudioClip>> bankValue = new Dictionary<int, List<AudioClip>>();
@@ -21,8 +24,7 @@ public class AudioEvent : ScriptableObject
 
     public void Initialize()
     {
-        
-        //eventBus.Subscribe<OnAudioVarChange<AudioEnums>>();
+       //eventBus.Subscribe<OnAudioVarChange<AudioEnums>>();
     }
 
     public void Play(AudioSource audioSource, AudioDB audioDB, Func<IEnumerator, Coroutine> coroutineMethod)

@@ -18,6 +18,8 @@ public class CustomSpatialVolume : MonoBehaviour
     private float percentage;
     private float volume;
     private float cutOff;
+    private float direction;
+    private float stereoPan;
 
     private void Awake()
     {
@@ -39,7 +41,7 @@ public class CustomSpatialVolume : MonoBehaviour
             {
                 percentage = distance / maxDistance;
                 volume = Mathf.Lerp(maxVolume, minVolume, percentage);
-                cutOff = Mathf.Lerp(maxCutoff, 22000f, percentage);
+                cutOff = Mathf.Lerp(22000f,maxCutoff, percentage);
                 audioSource.volume = volume;
                 lowPass.cutoffFrequency = cutOff;
             }
@@ -47,11 +49,28 @@ public class CustomSpatialVolume : MonoBehaviour
         else
         {
             audioSource.volume = 0;
+            lowPass.cutoffFrequency = maxCutoff;
         }
+    }
+
+    private void StereoPan()
+    {
+        direction = this.transform.position.x - targetTransform.transform.position.x;
+        if(direction < 0)
+        {
+            stereoPan = Mathf.Lerp(0, -1, percentage);
+            
+        }
+        else
+        {
+            stereoPan = Mathf.Lerp(0, 1, percentage);
+        }
+        audioSource.panStereo = stereoPan;
     }
 
     private void Update()
     {
         Attenuation();
+        StereoPan();
     }
 }

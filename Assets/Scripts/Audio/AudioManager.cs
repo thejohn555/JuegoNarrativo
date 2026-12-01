@@ -22,7 +22,7 @@ public class AudioManager : Singleton<AudioManager>
         MusicSource = transform.Find("MusicSource").GetComponent<AudioSource>();
     }
 
-    private void Start()
+    private void OnEnable()
     {
         eventBus.Subscribe<OnMusicPlay>(PlayMusic);
         eventBus.Subscribe<OnSFXPlay>(PlaySFX);
@@ -50,7 +50,6 @@ public class AudioManager : Singleton<AudioManager>
         else
         {
             audioDB.EventList[args.audioEvent].Play(args.audioSource, audioDB, StartCoroutine);
-            
         }
     }
 
@@ -62,5 +61,11 @@ public class AudioManager : Singleton<AudioManager>
     private IEnumerator iddd()
     {
         yield return null;
+    }
+
+    private void OnDisable()
+    {
+        eventBus.UnSubscribe<OnMusicPlay>(PlayMusic);
+        eventBus.UnSubscribe<OnSFXPlay>(PlaySFX);
     }
 }
