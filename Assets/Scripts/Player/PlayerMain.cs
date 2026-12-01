@@ -1,4 +1,6 @@
+using System;
 using EventBuses;
+using Managers;
 using UnityEngine;
 
 namespace Player
@@ -6,7 +8,7 @@ namespace Player
     [RequireComponent(typeof(PlayerMovementSystem))]
     public class PlayerMain : MonoBehaviour
     {
-        [SerializeField] public EventBusSO  EventBus;
+        [HideInInspector] public EventBusSO  EventBus;
         [SerializeField] private InputActionsSO inputReader;
         [SerializeField] public LayerMask whatIsClickable;
 
@@ -22,9 +24,14 @@ namespace Player
             Cam = Camera.main;
             MovementSystem = GetComponent<PlayerMovementSystem>();
         }
-        private void OnDestroy()
+
+        private void Start()
         {
-            inputReader.Distroy();
+            transform.position = SceneGameManager.Instance.SavedPosition;
+            if (SceneGameManager.Instance.SavedOrientation == -1)
+            {
+                transform.eulerAngles += new Vector3(0f, 0f, 180f);
+            }
         }
     }
 }

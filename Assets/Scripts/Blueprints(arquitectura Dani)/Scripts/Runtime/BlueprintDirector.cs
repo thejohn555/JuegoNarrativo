@@ -12,6 +12,7 @@ using Blueprints_arquitectura_Dani_.Runtime.RuntimeNodes.StartDialogue;
 using Blueprints_arquitectura_Dani_.Runtime.TriggerNode;
 using Blueprints_arquitectura_Dani_.Scripts.Runtime.RuntimeNodes.ChangeNpcState;
 using Blueprints_arquitectura_Dani_.Scripts.Runtime.RuntimeNodes.OnDialogueEnd;
+using Blueprints_arquitectura_Dani_.Scripts.Runtime.RuntimeNodes.OnDialogueEventTrigger;
 using Blueprints_arquitectura_Dani_.Scripts.Runtime.RuntimeNodes.OnItemCollected;
 using Blueprints_arquitectura_Dani_.Scripts.Runtime.RuntimeNodes.PlayTimeLine;
 using Blueprints_arquitectura_Dani_.Scripts.Runtime.RuntimeNodes.SetInteractable;
@@ -53,6 +54,7 @@ namespace Blueprints_arquitectura_Dani_.Runtime
                 {typeof(PlayTimelineRuntime),new PlayTimelineExecutor()},
                 {typeof(StartBarkRuntime),new StartBarkExecutor()},
                 {typeof(OnDialogueEndRuntime),new OnDialogueEndExecutor()},
+                {typeof(OnDialogueEventTriggerRuntime),new OnDialogueEventTriggerExecutor()},
                 
             };
             if (Instance == null)
@@ -143,6 +145,9 @@ namespace Blueprints_arquitectura_Dani_.Runtime
                         case OnDialogueEndRuntime:
                             BlueprintDictionaryManager.Instance.AddToDictionary(NodeTypes.OnDialogueEnd, "-", node);
                             break;
+                        case OnDialogueEventTriggerRuntime:
+                            BlueprintDictionaryManager.Instance.AddToDictionary(NodeTypes.OnDialogueEventTrigger, "-", node);
+                            break;
                     }
 
                     idx++;
@@ -210,6 +215,10 @@ namespace Blueprints_arquitectura_Dani_.Runtime
                     break;
                 case NodeTypes.OnDialogueEnd:
                     foreach (var group in manager.dialogueEndList)
+                        StartCoroutine(RunFrom(group,obj));
+                    break;
+                case  NodeTypes.OnDialogueEventTrigger:
+                    foreach (var group in manager.dialogueEventTrigger)
                         StartCoroutine(RunFrom(group,obj));
                     break;
             }

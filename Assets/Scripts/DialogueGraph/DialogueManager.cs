@@ -35,8 +35,7 @@ public class DialogueManager : Singleton<DialogueManager>
             return;
         }
 
-        var player = GameObject.FindGameObjectWithTag("Player");
-        StartDialogue(npc.CurrentGraph, npc.BuildDialogueData(player));
+        StartDialogue(npc.CurrentGraph, npc.BuildDialogueData());
     }
     public void StartDialogue(RuntimeDialogueGraph graph, DialogueData data)
     {
@@ -61,6 +60,17 @@ public class DialogueManager : Singleton<DialogueManager>
         if (string.IsNullOrEmpty(nodeID) || currentNode == null)
         {
             EndDialogue();
+            return;
+        }
+
+        if (currentNode.IsEventNode)
+        {
+            if (!string.IsNullOrEmpty(currentNode.EventName))
+            {
+                EventBus.Publish(new OnDialogueEventTriggered(currentNode.EventName));
+            }
+
+            AdvanceToNextNode();
             return;
         }
 
