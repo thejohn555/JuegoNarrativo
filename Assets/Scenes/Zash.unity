@@ -3668,81 +3668,13 @@ PrefabInstance:
       propertyPath: m_Name
       value: Kidnapper
       objectReference: {fileID: 0}
-    - target: {fileID: 1005958542439269062, guid: 8cd9b2f50e21a224b8b39aa85721d1cf, type: 3}
-      propertyPath: barkGraph
-      value: 
-      objectReference: {fileID: 3965311268370046156, guid: 7e4286cce9b331144b6ef22b561527a9, type: 3}
-    - target: {fileID: 1005958542439269062, guid: 8cd9b2f50e21a224b8b39aa85721d1cf, type: 3}
-      propertyPath: description
-      value: 
-      objectReference: {fileID: 3965311268370046156, guid: 11d1f857e32d4ae45aba65d0bcf0aa94, type: 3}
-    - target: {fileID: 1005958542439269062, guid: 8cd9b2f50e21a224b8b39aa85721d1cf, type: 3}
-      propertyPath: npcTextColor.b
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1005958542439269062, guid: 8cd9b2f50e21a224b8b39aa85721d1cf, type: 3}
-      propertyPath: npcTextColor.g
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1005958542439269062, guid: 8cd9b2f50e21a224b8b39aa85721d1cf, type: 3}
-      propertyPath: npcTextColor.r
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1005958542439269062, guid: 8cd9b2f50e21a224b8b39aa85721d1cf, type: 3}
-      propertyPath: interactionCursor
-      value: 
-      objectReference: {fileID: 2800000, guid: 9b53f51b83e004c4984a28098162c6f5, type: 3}
-    - target: {fileID: 1005958542439269062, guid: 8cd9b2f50e21a224b8b39aa85721d1cf, type: 3}
-      propertyPath: alternativeBarkStates.Array.size
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1005958542439269062, guid: 8cd9b2f50e21a224b8b39aa85721d1cf, type: 3}
-      propertyPath: <InteractionDistance>k__BackingField
-      value: 0.3
-      objectReference: {fileID: 0}
-    - target: {fileID: 1005958542439269062, guid: 8cd9b2f50e21a224b8b39aa85721d1cf, type: 3}
-      propertyPath: <InteractionOffset>k__BackingField.x
-      value: -1.24
-      objectReference: {fileID: 0}
-    - target: {fileID: 3089866088664511806, guid: 8cd9b2f50e21a224b8b39aa85721d1cf, type: 3}
-      propertyPath: m_Size.x
-      value: 7.0086975
-      objectReference: {fileID: 0}
-    - target: {fileID: 3089866088664511806, guid: 8cd9b2f50e21a224b8b39aa85721d1cf, type: 3}
-      propertyPath: m_Size.y
-      value: 17.305235
-      objectReference: {fileID: 0}
-    - target: {fileID: 3089866088664511806, guid: 8cd9b2f50e21a224b8b39aa85721d1cf, type: 3}
-      propertyPath: m_Offset.x
-      value: -1.0725598
-      objectReference: {fileID: 0}
-    - target: {fileID: 3089866088664511806, guid: 8cd9b2f50e21a224b8b39aa85721d1cf, type: 3}
-      propertyPath: m_Offset.y
-      value: 1.0725546
-      objectReference: {fileID: 0}
-    - target: {fileID: 5609410937907581335, guid: 8cd9b2f50e21a224b8b39aa85721d1cf, type: 3}
-      propertyPath: m_SortingOrder
-      value: -1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6008157236824627956, guid: 8cd9b2f50e21a224b8b39aa85721d1cf, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 0.2
-      objectReference: {fileID: 0}
-    - target: {fileID: 6008157236824627956, guid: 8cd9b2f50e21a224b8b39aa85721d1cf, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 0.2
-      objectReference: {fileID: 0}
-    - target: {fileID: 6008157236824627956, guid: 8cd9b2f50e21a224b8b39aa85721d1cf, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 0.2
-      objectReference: {fileID: 0}
     - target: {fileID: 6008157236824627956, guid: 8cd9b2f50e21a224b8b39aa85721d1cf, type: 3}
       propertyPath: m_LocalPosition.x
       value: -3.4499998
       objectReference: {fileID: 0}
     - target: {fileID: 6008157236824627956, guid: 8cd9b2f50e21a224b8b39aa85721d1cf, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -2.85
+      value: -9.49
       objectReference: {fileID: 0}
     - target: {fileID: 6008157236824627956, guid: 8cd9b2f50e21a224b8b39aa85721d1cf, type: 3}
       propertyPath: m_LocalPosition.z
@@ -3775,10 +3707,6 @@ PrefabInstance:
     - target: {fileID: 6008157236824627956, guid: 8cd9b2f50e21a224b8b39aa85721d1cf, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6008157236824627956, guid: 8cd9b2f50e21a224b8b39aa85721d1cf, type: 3}
-      propertyPath: m_ConstrainProportionsScale
-      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
