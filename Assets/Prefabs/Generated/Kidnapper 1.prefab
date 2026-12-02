@@ -28,7 +28,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: -1}
-  m_LocalScale: {x: 0.85, y: 0.85, z: 0.85}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 8744936377354581586}
@@ -62,7 +62,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactives.NPC
   <InteractionDistance>k__BackingField: 0.3
-  <InteractionOffset>k__BackingField: {x: -1.24, y: 0}
+  <InteractionOffset>k__BackingField: {x: -1.74, y: -2.18}
   showInteractionGizmo: 1
   description: {fileID: 3965311268370046156, guid: 11d1f857e32d4ae45aba65d0bcf0aa94, type: 3}
   interactionCursor: {fileID: 2800000, guid: 9b53f51b83e004c4984a28098162c6f5, type: 3}
@@ -110,7 +110,7 @@ Transform:
   m_GameObject: {fileID: 3036141953927668122}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0, y: 10.24, z: 0}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -210,7 +210,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.0038201213, y: 0.0014715195}
+  m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -220,7 +220,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.6764115, y: 4.60746}
+  m_Size: {x: 2, y: 5}
   m_EdgeRadius: 0
 --- !u!95 &3481337920126808587
 Animator:
