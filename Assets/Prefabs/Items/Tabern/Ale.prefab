@@ -73,6 +73,7 @@ MonoBehaviour:
   ingredientA: {fileID: 0}
   ingredientB: {fileID: 0}
   itemIcon: {fileID: 0}
+  itemDescription: Strong ale. The sort that makes fools careless with their words.
 --- !u!114 &5950724693985044333
 MonoBehaviour:
   m_ObjectHideFlags: 0

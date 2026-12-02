@@ -73,6 +73,7 @@ MonoBehaviour:
   ingredientA: {fileID: 0}
   ingredientB: {fileID: 0}
   itemIcon: {fileID: 0}
+  itemDescription: A handful of gold coins, worn smooth from passing through countless hands.
 --- !u!114 &3468550052218282746
 MonoBehaviour:
   m_ObjectHideFlags: 0

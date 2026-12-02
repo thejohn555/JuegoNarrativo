@@ -244,6 +244,7 @@ MonoBehaviour:
   ingredientA: {fileID: 0}
   ingredientB: {fileID: 0}
   itemIcon: {fileID: 0}
+  itemDescription: An old iron nail. Small, but there's a fair bit of weight in its head.
 --- !u!114 &4130211453572493152
 MonoBehaviour:
   m_ObjectHideFlags: 0

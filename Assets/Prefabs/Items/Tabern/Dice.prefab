@@ -244,6 +244,7 @@ MonoBehaviour:
   ingredientA: {fileID: 0}
   ingredientB: {fileID: 0}
   itemIcon: {fileID: 0}
+  itemDescription: A die carved from bone, with markings etched by hand. I've seen hundreds like it in the taverns of Zamora.
 --- !u!114 &619354430576736906
 MonoBehaviour:
   m_ObjectHideFlags: 0
