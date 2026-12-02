@@ -10,6 +10,7 @@ namespace Assets.Scripts.EventBuses
         public AudioEventsID audioEvent;
         public SFXID sfxClip;
         public AudioSource audioSource;
+        public AudioClip audioClip;
 
 
         public OnSFXPlay(SFXID audio, AudioSource audioSource)
@@ -17,13 +18,22 @@ namespace Assets.Scripts.EventBuses
             this.sfxClip = audio;
             audioEvent = AudioEventsID.NULL;
             this.audioSource = audioSource;
+            audioClip = null;
         }
 
         public OnSFXPlay(AudioEventsID audioEvent, AudioSource audioSource)
         {
             this.audioEvent = audioEvent;
             sfxClip = SFXID.NULL;
-            this.audioSource = audioSource;           
+            this.audioSource = audioSource;
+            audioClip = null;
+        }
+        public OnSFXPlay(AudioClip audioClip, AudioSource audioSource)
+        {
+            this.audioClip = audioClip;
+            this.audioSource = audioSource;
+            sfxClip = SFXID.NULL;
+            audioEvent = AudioEventsID.NULL;
         }
     }
 }

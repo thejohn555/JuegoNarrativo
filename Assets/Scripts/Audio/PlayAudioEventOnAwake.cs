@@ -7,7 +7,7 @@ using UnityEngine;
 namespace Assets.Scripts.Audio
 {
     [RequireComponent(typeof(AudioSource))]
-    internal class playEvent : MonoBehaviour
+    internal class PlayAudioEventOnAwake : MonoBehaviour
     {
         [SerializeField] private EventBusSO eventBus;
         [SerializeField] private AudioEventsID id;

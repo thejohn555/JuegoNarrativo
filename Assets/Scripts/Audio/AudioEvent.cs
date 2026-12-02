@@ -10,7 +10,7 @@ using UnityEngine;
 public class AudioEvent : ScriptableObject
 {
     [SerializeField] private EventBusSO eventBus;
-    [SerializeField] private List<SFXID> sfx;
+    [SerializeField] private List<AudioClip> sfx;
     [SerializeField] private SoundOptions soundOptions;
     [SerializeField] private VarOptions varOptions;
     [SerializeField] private bool loop;
@@ -69,9 +69,9 @@ public class AudioEvent : ScriptableObject
                     {
                         case SoundOptions.Concurrent:
 
-                            foreach (SFXID id in sfx)
+                            foreach (AudioClip clip in sfx)
                             {
-                                audioSource.PlayOneShot(audioDB.SfxList[id]);
+                                audioSource.PlayOneShot(clip);
                             }
                             break;
 
@@ -84,14 +84,14 @@ public class AudioEvent : ScriptableObject
 
                             int index = UnityEngine.Random.Range(0, sfx.Count);
 
-                            audioSource.clip = audioDB.SfxList[sfx[index]];
+                            audioSource.clip = sfx[index];
                             audioSource.Play();
                             
 
                             break;
 
                         case SoundOptions.Single:
-                            audioSource.clip = audioDB.SfxList[sfx[0]];
+                            audioSource.clip = sfx[0];
                             audioSource.Play();
                             break;
                     }
@@ -114,7 +114,7 @@ public class AudioEvent : ScriptableObject
         {
             for (int i = 0; i < sfx.Count; i++)
             {
-                audioSource.clip = audioDB.SfxList[sfx[i]];
+                audioSource.clip = sfx[i];
                 audioSource.Play();
                 yield return new WaitForSeconds(audioSource.clip.length);
             }
