@@ -34,6 +34,7 @@ namespace ItemFactory
 
     public sealed class DoorFactoryTypeOptions : FactoryTypeOptions
     {
+        private int destinationSceneIndex = -1;
         private int orientation;
 
         public override Type ComponentType => typeof(Interactives.Door);
@@ -41,7 +42,23 @@ namespace ItemFactory
         public override void DrawOptions()
         {
             EditorGUILayout.LabelField("Door Settings", EditorStyles.boldLabel);
+            destinationSceneIndex = EditorGUILayout.IntField("Destination scene index", destinationSceneIndex);
             orientation = EditorGUILayout.IntSlider("Orientation", orientation, -1, 0);
+            EditorGUILayout.HelpBox(
+                "Enter the destination scene's build index.",
+                MessageType.Info);
+        }
+
+        public override bool Validate(out string error)
+        {
+            if (destinationSceneIndex < 0)
+            {
+                error = "Enter a destination scene build index of 0 or greater.";
+                return false;
+            }
+
+            error = null;
+            return true;
         }
 
         public override void ConfigureCreatedObject(GameObject target)
@@ -53,8 +70,21 @@ namespace ItemFactory
             if (door != null)
             {
                 SerializedObject serializedDoor = new SerializedObject(door);
+                SerializedProperty destinationProperty =
+                    serializedDoor.FindProperty("<DestinationScenePath>k__BackingField");
                 SerializedProperty orientationProperty =
                     serializedDoor.FindProperty("<Orientation>k__BackingField");
+                if (destinationProperty != null)
+                {
+                    Undo.RecordObject(door, "Set door destination scene");
+                    destinationProperty.intValue = destinationSceneIndex;
+                    serializedDoor.ApplyModifiedProperties();
+                    EditorUtility.SetDirty(door);
+                }
+                else
+                {
+                    Debug.LogWarning("Factory: Door.DestinationScenePath was not found.", door);
+                }
 
                 if (orientationProperty != null)
                 {
@@ -260,10 +290,8 @@ namespace ItemFactory
 
     public sealed class CollectableObjectFactoryTypeOptions : FactoryTypeOptions
     {
-        private const string CollectableEffectPrefabPath = "Assets/Prefabs/Animated/StarInteract.prefab";
         private bool includeInNodeGraph;
         public override Type ComponentType => typeof(Interactives.CollectableObject);
-        private GameObject collectableEffectPrefab;
 
         private bool isCrafted;
         private bool iconOnInventory;
@@ -274,10 +302,6 @@ namespace ItemFactory
         public override void DrawOptions()
         {
             EditorGUILayout.LabelField("Collectible Settings", EditorStyles.boldLabel);
-            if (collectableEffectPrefab == null)
-                collectableEffectPrefab = AssetDatabase.LoadAssetAtPath<GameObject>(CollectableEffectPrefabPath);
-            collectableEffectPrefab = (GameObject)EditorGUILayout.ObjectField(
-                "Collectable effect prefab", collectableEffectPrefab, typeof(GameObject), false);
             includeInNodeGraph = EditorGUILayout.Toggle("Include in NodeGraph", includeInNodeGraph);
 
             iconOnInventory = EditorGUILayout.Toggle("Change Inventory Icon?", iconOnInventory);
@@ -329,11 +353,8 @@ namespace ItemFactory
                 Debug.LogWarning("Factory: the collectible component was not found.", target);
                 return;
             }
-
-            AddCollectableEffect(target);
-
-            if (includeInNodeGraph)
-                DicitionaryFuntions.AddToDictionary(NodeTypes.ReferenceGo, target);
+            if (!includeInNodeGraph) return;
+            DicitionaryFuntions.AddToDictionary(NodeTypes.ReferenceGo, target);
         
             if (isCrafted)
             {
@@ -348,34 +369,6 @@ namespace ItemFactory
                 serializedCollectable.ApplyModifiedProperties();
                 EditorUtility.SetDirty(collectableObject);
             }
-        }
-
-        private void AddCollectableEffect(GameObject collectable)
-        {
-            if (collectableEffectPrefab == null)
-            {
-                Debug.LogError($"Factory: assign the collectable effect prefab (expected at {CollectableEffectPrefabPath}).", collectable);
-                return;
-            }
-
-            SpriteRenderer spriteRenderer = collectable.GetComponentInChildren<SpriteRenderer>();
-            if (spriteRenderer == null || spriteRenderer.sprite == null)
-            {
-                Debug.LogError("Factory: cannot center the collectable effect because the object has no sprite.", collectable);
-                return;
-            }
-
-            GameObject effect = (GameObject)PrefabUtility.InstantiatePrefab(collectableEffectPrefab, collectable.scene);
-            if (effect == null)
-            {
-                Debug.LogError("Factory: could not instantiate the collectable effect prefab.", collectable);
-                return;
-            }
-
-            Undo.RegisterCreatedObjectUndo(effect, "Add collectable effect");
-            effect.transform.SetParent(spriteRenderer.transform, false);
-            effect.transform.localPosition = spriteRenderer.sprite.bounds.center;
-            effect.transform.localRotation = Quaternion.identity;
         }
     }
     public static class DicitionaryFuntions
