@@ -6,7 +6,7 @@ using UnityEngine.SceneManagement;
 public class UIManager : Singleton<UIManager>
 {
     [SerializeField] private CanvasGroup transitionCanvasGroup;
-    [SerializeField] private float transitionDuration = 1f;
+    [SerializeField] private float transitionDuration = 3f;
 
     [Header("Configuración de Escenas")]
     [SerializeField] private string[] levelScenesToFade;
@@ -69,7 +69,7 @@ public class UIManager : Singleton<UIManager>
 
         while (time < transitionDuration)
         {
-            time += Time.deltaTime;
+            time += Time.unscaledDeltaTime;
             transitionCanvasGroup.alpha = Mathf.Lerp(startAlpha, targetAlpha, time / transitionDuration);
             yield return null;
         }
