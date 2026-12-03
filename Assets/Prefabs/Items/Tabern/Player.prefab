@@ -169,6 +169,7 @@ MonoBehaviour:
   whatIsClickable:
     serializedVersion: 2
     m_Bits: 4294967295
+  animator: {fileID: 0}
 --- !u!114 &4026787330613230292
 MonoBehaviour:
   m_ObjectHideFlags: 0
