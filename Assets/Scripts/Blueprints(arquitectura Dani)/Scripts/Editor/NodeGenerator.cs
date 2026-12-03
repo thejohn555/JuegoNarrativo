@@ -73,11 +73,17 @@ namespace Blueprints_arquitectura_Dani_.Editor.Blueprints_arquitectura_Dani_.Edi
                   used.Add(id);
               }
           }
+          if (used.Count == 0)
+          {
+              if (File.Exists(path))
+                  File.Delete(path);
+
+              return;
+          }
               sb.AppendLine("}");
               string content = sb.ToString();
               if (File.Exists(path) && File.ReadAllText(path) == content)
               {
-                  //Debug.Log("[TriggerNodes] Sin cambios");
                   return;
               }
 
