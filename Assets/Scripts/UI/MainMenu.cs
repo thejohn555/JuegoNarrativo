@@ -6,7 +6,7 @@ public class MainMenu : MonoBehaviour
 {
     public void Play()
     {
-        UIManager.Instance.LoadScene("Taberna");
+        UIManager.Instance.LoadScene("TabernaGood");
     }
 
     public void Quit()
