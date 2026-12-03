@@ -28,8 +28,8 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: -1}
-  m_LocalScale: {x: 0.048828125, y: 0.048828125, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 8744936377354581586}
   m_Father: {fileID: 0}
@@ -61,16 +61,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 870c1451166640689cd9bf9fc9ce2d02, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactives.NPC
-  <InteractionDistance>k__BackingField: 2
-  <InteractionOffset>k__BackingField: {x: 0, y: 0}
+  <InteractionDistance>k__BackingField: 0.3
+  <InteractionOffset>k__BackingField: {x: -1.74, y: -2.18}
   showInteractionGizmo: 1
-  description: {fileID: 0}
-  interactionCursor: {fileID: 0}
+  description: {fileID: 3965311268370046156, guid: 11d1f857e32d4ae45aba65d0bcf0aa94, type: 3}
+  interactionCursor: {fileID: 2800000, guid: 9b53f51b83e004c4984a28098162c6f5, type: 3}
   cursorHotspot: {x: 0, y: 0}
   npcID: Kidnapper
   currentGraph: {fileID: 3965311268370046156, guid: 406c9a1ccaa534a4cb55cc974760856d, type: 3}
-  barkGraph: {fileID: 0}
-  npcTextColor: {r: 1, g: 1, b: 1, a: 1}
+  barkGraph: {fileID: 3965311268370046156, guid: 7e4286cce9b331144b6ef22b561527a9, type: 3}
+  alternativeBarkStates: []
+  npcTextColor: {r: 1, g: 0, b: 0, a: 1}
   alternativeStates:
   - StateID: KidnapperGiveAle
     DialogueGraph: {fileID: 3965311268370046156, guid: fff80e05cde8bc44a903da95a17180cf, type: 3}
@@ -80,6 +81,7 @@ MonoBehaviour:
   cameraOffset: {x: 0, y: 1, z: 0}
   zoom: 3
   smoothTime: 0.5
+  currentStateId: 
 --- !u!1 &3036141953927668122
 GameObject:
   m_ObjectHideFlags: 0
@@ -91,6 +93,7 @@ GameObject:
   - component: {fileID: 8744936377354581586}
   - component: {fileID: 5609410937907581335}
   - component: {fileID: 3089866088664511806}
+  - component: {fileID: 3481337920126808587}
   m_Layer: 0
   m_Name: Visual
   m_TagString: Untagged
@@ -107,7 +110,7 @@ Transform:
   m_GameObject: {fileID: 3036141953927668122}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0, y: 10.24, z: 0}
+  m_LocalPosition: {x: -0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -160,9 +163,9 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: -1
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: efbe08f09ed50e046a3dce134a1eb1bc, type: 3}
+  m_Sprite: {fileID: -1087930139241901597, guid: a46ea989b00195d43b5b044486988ed3, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -211,11 +214,33 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 20.48, y: 20.48}
+    oldSize: {x: 1.57, y: 4.46}
     newSize: {x: 20.48, y: 20.48}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 20.48, y: 20.48}
+  m_Size: {x: 2, y: 5}
   m_EdgeRadius: 0
+--- !u!95 &3481337920126808587
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3036141953927668122}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 486f3b11a96a6904d8d08cc6c102f36d, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0

@@ -15,13 +15,19 @@ namespace Interactives
         [Header("Crafting Ingredients (Opcional)")]
         public GameObject ingredientA;
         public GameObject ingredientB;
-
+        
         [HideInInspector] public Sprite itemIcon;
+        
+        [Header("Inventory Info (Opcional)")]
+        [TextArea(2, 4)]
+        public string itemDescription;
+        
         
         public override void Interact(GameObject interactor)
         {
             Debug.Log("Se ha interactuado con el objeto");
             Cursor.SetCursor(null, Vector2.zero, CursorMode.Auto);
+            
             if (InventoryManager.Instance == null)
             {
                 Debug.LogWarning("No se encontró ningún InventoryManager activo en la escena.");
@@ -47,6 +53,12 @@ namespace Interactives
             if (added)
             {
                 Debug.Log("Añadido");
+                Player.PlayerMain playerMain = interactor != null
+                    ? interactor.transform.root.GetComponent<Player.PlayerMain>()
+                    : null;
+                if (playerMain != null && playerMain.animator != null)
+                    playerMain.animator.SetTrigger("TakeObject");
+
                 // Si se añadió correctamente al inventario, desaparece de la escena
                 BlueprintsEventManager.Instance.GetLastGuid(guid);
                 BlueprintsEventManager.Instance.Raise(NodeTypes.OnItemColleted, this.gameObject);

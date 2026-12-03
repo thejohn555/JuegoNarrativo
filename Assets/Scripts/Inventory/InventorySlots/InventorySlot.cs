@@ -12,7 +12,6 @@ public class InventorySlot : MonoBehaviour, IBeginDragHandler, IDragHandler, IEn
     private static int draggedFromIndex = -1;
     
     // Si el slot se desactiva mientras se arrastra (por ejemplo, al cerrar el inventario),
-    // Unity ya no le envía OnEndDrag, así que la limpieza se hace aquí.
     void OnDisable()
     {
         if (draggedFromIndex == slotIndex)
@@ -135,6 +134,19 @@ public class InventorySlot : MonoBehaviour, IBeginDragHandler, IDragHandler, IEn
     {
         Debug.Log($"Slot clicked {slotIndex} | button: {eventData.button} | dragging: {eventData.dragging} ");
 
+        if (eventData.dragging) return;
+
+        //mostrar descripción del ítem
+        if (eventData.button == PointerEventData.InputButton.Right)
+        {
+            if (InventoryManager.Instance != null)
+            {
+                InventoryManager.Instance.ShowDescription(slotIndex);
+            }
+            
+            return;
+        }
+        
         if (eventData.button != PointerEventData.InputButton.Left || eventData.dragging)
         {
             return;

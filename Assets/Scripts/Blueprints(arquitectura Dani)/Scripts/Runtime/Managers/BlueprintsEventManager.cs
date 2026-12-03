@@ -30,7 +30,6 @@ namespace Blueprints_arquitectura_Dani_.Runtime
 
         public void Raise(NodeTypes type, GameObject source)
         {
-            Debug.Log("Raise");
             OnEvent?.Invoke(type, source);
         }
 

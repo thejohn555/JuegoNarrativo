@@ -3,4 +3,8 @@ using System;
 using Unity.GraphToolkit.Editor;
 namespace Blueprints_arquitectura_Dani_.Editor.Blueprints_arquitectura_Dani_.Editor.Nodes.Generated
 {
+    [Serializable]
+    [Node(categoryPath:"Nodes/TabernaGood/Nodes/StartNodes/Triggers")]
+    public class OnTriggerEnter_TabernaGood_Trigger_Kidnapper : OnTriggerEnterNode
+    { public override string Key => "Trigger_Kidnapper"; }
 }

@@ -17,9 +17,32 @@ namespace Managers
         [SerializeField] NPC Kidnapper;
         public void SwapScene(Door door)
         {
+            if (door == null)
+            {
+                Debug.LogError("No se puede cambiar de escena: la puerta de destino es nula.", this);
+                return;
+            }
+
             SavedPosition = door.transform.position;
             SavedOrientation = door.Orientation;
-            SceneManager.LoadScene(door.DestinationScenePath);
+
+            string destinationSceneName = door.gameObject.scene.name;
+            if (destinationSceneName != SceneManager.GetActiveScene().name)
+            {
+                SceneManager.LoadScene(destinationSceneName);
+                return;
+            }
+
+            Player.PlayerMain player = FindFirstObjectByType<Player.PlayerMain>();
+            if (player == null)
+            {
+                Debug.LogError("No se encontró PlayerMain para actualizar su posición.", this);
+                return;
+            }
+
+            player.transform.position = SavedPosition;
+            if (SavedOrientation == -1)
+                player.transform.eulerAngles += new Vector3(0f, 0f, 180f);
         }
 
         public void SwapScene(int Index)

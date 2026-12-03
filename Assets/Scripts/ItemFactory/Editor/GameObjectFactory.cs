@@ -115,23 +115,19 @@ public static class GameObjectFactory
 
         // The interactive script may require an Outliner through RequireComponent.
         // Configure the component Unity has already added; do not add one here.
-        if (config.addOutliner)
+        Outliner outliner = go.GetComponent<Outliner>();
+        if (outliner != null)
         {
-            Outliner outliner = go.GetComponent<Outliner>();
-            if (outliner != null)
+            outliner.OutlineSprite = config.outlineSprite;
+            if (config.addOutliner)
             {
                 outliner.OutlineColor = config.outlineColor;
                 outliner.InteractionOutlineColor = config.interactionOutlineColor;
-                outliner.OutlineWidth = config.outlineScale;
-                EditorUtility.SetDirty(outliner);
             }
-            else
-            {
-                Debug.LogWarning(
-                    "Factory: the object has no configurable Outliner; none was added.",
-                    go);
-            }
+            EditorUtility.SetDirty(outliner);
         }
+        else if (config.addOutliner)
+            Debug.LogWarning("Factory: the object has no Outliner component to configure.", go);
 
         go.name = objectName;
 

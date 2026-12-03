@@ -82,4 +82,21 @@ public class InventoryManager : Singleton<InventoryManager>
             ui.Refresh(storage.Items, HeldSlotIndex);
         }
     }
+    
+    public void ShowDescription(int slotIndex)
+    {
+        if (ui == null || !storage.TryGetItem(slotIndex, out InventoryItem item))
+        {
+            return;
+        }
+
+        string text = item.Description;
+
+        if (string.IsNullOrWhiteSpace(text))
+        {
+            text = "Sin descripción.";
+        }
+        
+        ui.ShowDescription(text);
+    }
 }

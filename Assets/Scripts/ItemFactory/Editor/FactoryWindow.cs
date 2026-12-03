@@ -38,11 +38,10 @@ public class FactoryWindow : EditorWindow
     private bool addRigidbody;
     private RigidbodyType2D bodyType = RigidbodyType2D.Static;
     private bool addOutliner;
-    
+    private Sprite outlineSprite;
     
     private Color outlineColor = Color.white;
     private Color interactionOutlineColor = Color.yellow;
-    private float outlineScale = 1.1f;
     private float outlineinteractionDistane = 2f;
     private Vector2 interactionOffset = Vector2.zero;
     private RuntimeDialogueGraph interactiveDescription;
@@ -87,6 +86,14 @@ public class FactoryWindow : EditorWindow
         if (includeSprite)
             DrawSpriteBrowser();
 
+        bool objectRequiresOutliner = SelectedTypeRequiresOutliner();
+        if (objectRequiresOutliner || addOutliner)
+        {
+            EditorGUILayout.LabelField("Outliner", EditorStyles.boldLabel);
+            outlineSprite = (Sprite)EditorGUILayout.ObjectField(
+                "Required outliner sprite", outlineSprite, typeof(Sprite), false);
+        }
+
         EditorGUILayout.Space(8);
         DrawTransformSection();
         EditorGUILayout.Space(8);
@@ -96,9 +103,10 @@ public class FactoryWindow : EditorWindow
         EditorGUILayout.Space(12);
 
         bool needsSprite = includeSprite && selectedSprite == null;
+        bool needsOutlinerSprite = (SelectedTypeRequiresOutliner() || addOutliner) && outlineSprite == null;
         FactoryTypeOptions typeOptions = GetTypeOptions();
         bool invalidTypeOptions = typeOptions != null && !typeOptions.Validate(out _);
-        using (new EditorGUI.DisabledScope(needsSprite || invalidTypeOptions))
+        using (new EditorGUI.DisabledScope(needsSprite || needsOutlinerSprite || invalidTypeOptions))
         {
             if (GUILayout.Button("Create object in scene", GUILayout.Height(34)))
                 CreateObject();
@@ -243,12 +251,11 @@ public class FactoryWindow : EditorWindow
         if (addRigidbody)
             bodyType = (RigidbodyType2D)EditorGUILayout.EnumPopup("Rigidbody type", bodyType);
 
-        addOutliner = EditorGUILayout.Toggle("Configure Outliner", addOutliner);
+        addOutliner = EditorGUILayout.Toggle("Configure Outliner colors", addOutliner);
         if (addOutliner)
         {
             outlineColor = EditorGUILayout.ColorField("Outline color", outlineColor);
             interactionOutlineColor = EditorGUILayout.ColorField("Interaction outline color", interactionOutlineColor);
-            outlineScale = EditorGUILayout.Slider("Outline scale", outlineScale, 1f, 1.5f);
         }
 
         FactoryTypeOptions typeOptions = GetTypeOptions();
@@ -261,6 +268,13 @@ public class FactoryWindow : EditorWindow
             interactiveDescription = (RuntimeDialogueGraph)EditorGUILayout.ObjectField(
                 "Description graph (optional)", interactiveDescription, typeof(RuntimeDialogueGraph), false);
         }
+    }
+
+    private bool SelectedTypeRequiresOutliner()
+    {
+        FactoryTypeOptions options = GetTypeOptions();
+        return options != null && options.ComponentType != null &&
+               typeof(Interactives.Interactive).IsAssignableFrom(options.ComponentType);
     }
 
     private void DrawPrefabSection()
@@ -318,6 +332,12 @@ public class FactoryWindow : EditorWindow
         }
 
         FactoryTypeOptions typeOptions = GetTypeOptions();
+        if (addOutliner && outlineSprite == null)
+        {
+            EditorUtility.DisplayDialog("Factory", "Select an outliner sprite.", "OK");
+            return;
+        }
+
         if (typeOptions != null && !typeOptions.Validate(out string validationError))
         {
             EditorUtility.DisplayDialog("Factory", validationError, "OK");
@@ -342,9 +362,9 @@ public class FactoryWindow : EditorWindow
             addRigidbody = addRigidbody,
             bodyType = bodyType,
             addOutliner = addOutliner,
+            outlineSprite = outlineSprite,
             outlineColor = outlineColor,
             interactionOutlineColor = interactionOutlineColor,
-            outlineScale = outlineScale,
             outlineinteractionDistane = outlineinteractionDistane,
             interactionOffset = interactionOffset,
             interactiveDescription = interactiveDescription,
