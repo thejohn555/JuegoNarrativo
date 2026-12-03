@@ -3363,7 +3363,7 @@ BoxCollider2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2116777727}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 3
   m_Density: 1
   m_Material: {fileID: 0}
@@ -3448,8 +3448,8 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: 10.512162, y: -2.179718}
-      - {x: 7.128555, y: -2.3497796}
+    - - {x: 10.671057, y: -2.5968149}
+      - {x: 7.009384, y: -3.1839733}
       - {x: 6.875476, y: -9.206745}
       - {x: -1.0187819, y: -6.3848243}
       - {x: -0.95209074, y: -5.1069026}
@@ -3457,8 +3457,8 @@ PolygonCollider2D:
       - {x: -17.496794, y: -3.7302864}
       - {x: -20.053326, y: -9.980162}
       - {x: 7.4748626, y: -9.979336}
-      - {x: 8.471708, y: -3.2342675}
-      - {x: 9.397203, y: -3.2432985}
+      - {x: 8.849082, y: -4.9026546}
+      - {x: 10.171812, y: -4.812377}
       - {x: 13.251366, y: -5.0623465}
       - {x: 13.077203, y: -2.2698193}
   m_UseDelaunayMesh: 1
@@ -3825,7 +3825,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4252112229899444256, guid: 8bd784f793a26d84780b5b5b0c0e9a01, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -1
+      value: -2
       objectReference: {fileID: 0}
     - target: {fileID: 4252112229899444256, guid: 8bd784f793a26d84780b5b5b0c0e9a01, type: 3}
       propertyPath: m_LocalRotation.w
@@ -3858,6 +3858,18 @@ PrefabInstance:
     - target: {fileID: 4593633613192342425, guid: 8bd784f793a26d84780b5b5b0c0e9a01, type: 3}
       propertyPath: itemDescription
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 4593633613192342425, guid: 8bd784f793a26d84780b5b5b0c0e9a01, type: 3}
+      propertyPath: <InteractionDistance>k__BackingField
+      value: 1.17
+      objectReference: {fileID: 0}
+    - target: {fileID: 4593633613192342425, guid: 8bd784f793a26d84780b5b5b0c0e9a01, type: 3}
+      propertyPath: <InteractionOffset>k__BackingField.x
+      value: -0.84
+      objectReference: {fileID: 0}
+    - target: {fileID: 4593633613192342425, guid: 8bd784f793a26d84780b5b5b0c0e9a01, type: 3}
+      propertyPath: <InteractionOffset>k__BackingField.y
+      value: -0.68
       objectReference: {fileID: 0}
     - target: {fileID: 8858398409815618685, guid: 8bd784f793a26d84780b5b5b0c0e9a01, type: 3}
       propertyPath: m_Name
@@ -3974,7 +3986,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 165616291927863500, guid: 49f2d18cb7276634daf2065912143d9f, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -1
+      value: -2
       objectReference: {fileID: 0}
     - target: {fileID: 165616291927863500, guid: 49f2d18cb7276634daf2065912143d9f, type: 3}
       propertyPath: m_LocalRotation.w
@@ -4035,6 +4047,14 @@ PrefabInstance:
     - target: {fileID: 4372737969108625290, guid: 49f2d18cb7276634daf2065912143d9f, type: 3}
       propertyPath: itemDescription
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 4372737969108625290, guid: 49f2d18cb7276634daf2065912143d9f, type: 3}
+      propertyPath: <InteractionDistance>k__BackingField
+      value: 1.57
+      objectReference: {fileID: 0}
+    - target: {fileID: 4372737969108625290, guid: 49f2d18cb7276634daf2065912143d9f, type: 3}
+      propertyPath: <InteractionOffset>k__BackingField.x
+      value: -2.43
       objectReference: {fileID: 0}
     - target: {fileID: 8904527979224167138, guid: 49f2d18cb7276634daf2065912143d9f, type: 3}
       propertyPath: m_SpriteTilingProperty.newSize.x
