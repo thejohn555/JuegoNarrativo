@@ -1296,11 +1296,13 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: 0.53904796, y: 1.388666}
+    - - {x: 7.1837897, y: 1.7267747}
+      - {x: 6.353072, y: 2.071849}
+      - {x: 0.53904796, y: 1.388666}
       - {x: -9.851473, y: 1.31024}
       - {x: -19.217236, y: -2.5778465}
       - {x: 22.604666, y: -2.6372054}
-      - {x: 13.862104, y: 1.3892707}
+      - {x: 13.890524, y: 2.1296573}
   m_UseDelaunayMesh: 1
 --- !u!4 &832567778
 Transform:
@@ -2288,7 +2290,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.06030464, y: -1.2670668}
+  m_Offset: {x: 0.03850484, y: -1.1362691}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -2298,7 +2300,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 8.482296, y: 1.4459491}
+  m_Size: {x: 7.8283076, y: 1.1843536}
   m_EdgeRadius: 0
 --- !u!1 &1396883428
 GameObject:
@@ -3325,7 +3327,9 @@ GameObject:
   m_Component:
   - component: {fileID: 2116777729}
   - component: {fileID: 2116777728}
-  m_Layer: 0
+  - component: {fileID: 2116777730}
+  - component: {fileID: 2116777731}
+  m_Layer: 6
   m_Name: delante_0
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3407,6 +3411,112 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!61 &2116777730
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2116777727}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 8.31238, y: -4.2400217}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 40.96, y: 10.8}
+    newSize: {x: 40.96, y: 10.8}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 7.818654, y: 2.296812}
+  m_EdgeRadius: 0
+--- !u!60 &2116777731
+PolygonCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2116777727}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 40.96, y: 10.8}
+    newSize: {x: 40.96, y: 10.8}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Points:
+    m_Paths:
+    - - {x: 10.512162, y: -2.179718}
+      - {x: 7.128555, y: -2.3497796}
+      - {x: 6.875476, y: -9.206745}
+      - {x: -1.0187819, y: -6.3848243}
+      - {x: -0.95209074, y: -5.1069026}
+      - {x: -11.167168, y: -3.6732419}
+      - {x: -17.496794, y: -3.7302864}
+      - {x: -20.053326, y: -9.980162}
+      - {x: 7.4748626, y: -9.979336}
+      - {x: 8.471708, y: -3.2342675}
+      - {x: 9.397203, y: -3.2432985}
+      - {x: 13.251366, y: -5.0623465}
+      - {x: 13.077203, y: -2.2698193}
+  m_UseDelaunayMesh: 1
 --- !u!1001 &430906282360560025
 PrefabInstance:
   m_ObjectHideFlags: 0
