@@ -114,28 +114,6 @@ namespace Blueprints_arquitectura_Dani_.Editor.Blueprints_arquitectura_Dani_.Edi
       {
           foreach (var type in NodeGenTemplate.Map.Keys)
               GenerateFromScene(type);
-          
-          
-          CleanEmptyFiles();
-      }
-      private static void CleanEmptyFiles()
-      {
-          if (!Directory.Exists(outputFolder))
-              return;
-
-          string[] files = Directory.GetFiles(outputFolder, "*.cs");
-
-          foreach (string file in files)
-          {
-              string content = File.ReadAllText(file);
-
-              if (!content.Contains("[Serializable]"))
-              {
-                  File.Delete(file);
-              }
-          }
-
-          AssetDatabase.Refresh();
       }
     }
 }
