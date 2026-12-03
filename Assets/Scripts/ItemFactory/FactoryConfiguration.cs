@@ -33,9 +33,9 @@ public class FactoryConfiguration
     public RigidbodyType2D bodyType = RigidbodyType2D.Static;
 
     public bool addOutliner;
+    public Sprite outlineSprite;
     public Color outlineColor = Color.white;
     public Color interactionOutlineColor = Color.yellow;
-    public float outlineScale = 1.1f;
     public float outlineinteractionDistane = 2f;
     public Vector2 interactionOffset = Vector2.zero;
     public RuntimeDialogueGraph interactiveDescription;

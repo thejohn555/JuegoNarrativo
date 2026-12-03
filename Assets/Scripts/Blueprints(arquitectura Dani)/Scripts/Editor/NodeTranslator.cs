@@ -77,7 +77,7 @@ public static class NodeTranslator
                     requiredGuid = AssetDatabase.AssetPathToGUID(path);
                 }
                 bool destroy = false;
-                onInteractNode.GetNodeOptionByName(OnInteractNode.RequiredBoolOption);
+                onInteractNode.GetNodeOptionByName(OnInteractNode.RequiredBoolOption).TryGetValue(out destroy);
                 list.Add(new InteractRuntimeNode(onInteractNode.Key, requiredGuid,destroy));
                 return true;
             }

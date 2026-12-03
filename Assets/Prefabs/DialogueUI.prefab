@@ -48,6 +48,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 59c8828297772f14a9acc4c15b495615, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BarkSpawner
+  EventBus: {fileID: 0}
+  barkPrefab: {fileID: 0}
+  defaultCapacity: 4
+  maxPoolSize: 15
 --- !u!1 &2553169642083303933
 GameObject:
   m_ObjectHideFlags: 0

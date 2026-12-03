@@ -200,9 +200,9 @@ MonoBehaviour:
         m_LocalSubgraphs: []
         m_LastKnownBounds:
           serializedVersion: 2
-          x: -374
-          y: -206
-          width: 3405
+          x: -374.4
+          y: -206.4
+          width: 3405.5999
           height: 2268
         m_GraphElementMetaData:
         - m_Guid:

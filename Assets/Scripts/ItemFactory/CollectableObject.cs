@@ -53,6 +53,12 @@ namespace Interactives
             if (added)
             {
                 Debug.Log("Añadido");
+                Player.PlayerMain playerMain = interactor != null
+                    ? interactor.transform.root.GetComponent<Player.PlayerMain>()
+                    : null;
+                if (playerMain != null && playerMain.animator != null)
+                    playerMain.animator.SetTrigger("TakeObject");
+
                 // Si se añadió correctamente al inventario, desaparece de la escena
                 BlueprintsEventManager.Instance.GetLastGuid(guid);
                 BlueprintsEventManager.Instance.Raise(NodeTypes.OnItemColleted, this.gameObject);
