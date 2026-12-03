@@ -161,6 +161,7 @@ MonoBehaviour:
   maxVelocity: 4
   distanceForMinVelocity: 3
   distanceForMaxVelocity: 5
+  scaleLerpSpeed: 8
 --- !u!114 &7257925331431025924
 MonoBehaviour:
   m_ObjectHideFlags: 0
