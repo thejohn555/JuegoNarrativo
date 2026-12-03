@@ -8,8 +8,6 @@ using UnityEngine.Serialization;
 
 public class PlayerMovementSystem : PlayerSystem
 {
-    private static readonly int Moving = Animator.StringToHash("IsMoving");
-
     [Header("Movement")]
     [SerializeField] private float minVelocity = 1f;
     [FormerlySerializedAs("Velocity")]
@@ -92,13 +90,11 @@ public class PlayerMovementSystem : PlayerSystem
         if (currentPath == null || currentPath.Count == 0)
         {
             isMoving = false;
-            UpdateMovingAnimation();
             return;
         }
 
         currentWaypointIndex = 0;
         isMoving = true;
-        UpdateMovingAnimation();
     }
 
     private void CachePathfinding()
@@ -203,14 +199,6 @@ public class PlayerMovementSystem : PlayerSystem
             this.currentVelocity * Time.deltaTime
         );
 
-        float horizontalDelta = nextPosition.x - currentPosition.x;
-        if (Mathf.Abs(horizontalDelta) > Mathf.Epsilon)
-        {
-            Vector3 eulerAngles = main.transform.eulerAngles;
-            eulerAngles.y = horizontalDelta < 0f ? 180f : 0f;
-            main.transform.eulerAngles = eulerAngles;
-        }
-
         main.transform.position = new Vector3(
             nextPosition.x,
             nextPosition.y,
@@ -223,13 +211,6 @@ public class PlayerMovementSystem : PlayerSystem
         isMoving = false;
         destinationReached = reached;
         currentPath = null;
-        UpdateMovingAnimation();
-    }
-
-    private void UpdateMovingAnimation()
-    {
-        if (main.animator != null)
-            main.animator.SetBool(Moving, isMoving);
     }
 
     public bool ReacheDestination()

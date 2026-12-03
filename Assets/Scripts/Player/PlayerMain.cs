@@ -11,7 +11,6 @@ namespace Player
         [HideInInspector] public EventBusSO  EventBus;
         [SerializeField] private InputActionsSO inputReader;
         [SerializeField] public LayerMask whatIsClickable;
-        [HideInInspector] public Animator animator;
 
         public PlayerMovementSystem MovementSystem { get; private set; }
 
@@ -24,7 +23,6 @@ namespace Player
             EventBus=inputReader.EventBus;
             Cam = Camera.main;
             MovementSystem = GetComponent<PlayerMovementSystem>();
-            animator = GetComponentInChildren<Animator>();
         }
 
         private void Start()
