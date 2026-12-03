@@ -17,7 +17,7 @@ public class DialogueUI : FloatingTextUI
 
     private RuntimeDialogueNode currentNode;
     private string currentFullText;
-    private Coroutine autoCloseCoroutine;
+    private Coroutine autoAdvanceCoroutine;
     private Vector3 defaultAnchoredPosition;
 
     private bool isDialogueMode;
@@ -95,7 +95,7 @@ public class DialogueUI : FloatingTextUI
     private void OnNodeDisplayed(OnNodeDisplayedEvent ev)
     {
         if (typeWritingCoroutine != null) StopCoroutine(typeWritingCoroutine);
-        if (autoCloseCoroutine != null) StopCoroutine(autoCloseCoroutine);
+        if (autoAdvanceCoroutine != null) StopCoroutine(autoAdvanceCoroutine);
 
         currentNode = ev.Node;
         speakerText.text = ev.Node.SpeakerName;
@@ -198,6 +198,14 @@ public class DialogueUI : FloatingTextUI
 
     protected override void OnTypingCompleted()
     {
+        if (!isDialogueMode) autoAdvanceCoroutine = StartCoroutine(AutoAdvanceRoutine());
         GenerateChoices();
+    }
+
+    private IEnumerator AutoAdvanceRoutine()
+    {
+        yield return new WaitForSeconds(2.5f);
+        autoAdvanceCoroutine = null;
+        DialogueManager.Instance.AdvanceToNextNode();
     }
 }
