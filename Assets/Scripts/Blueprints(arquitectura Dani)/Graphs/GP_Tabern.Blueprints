@@ -19,6 +19,188 @@ MonoBehaviour:
     RefIds:
     - rid: -2
       type: {class: , ns: , asm: }
+    - rid: 2495803522476933259
+      type: {class: UserNodeModelImp, ns: Unity.GraphToolkit.Editor.Implementation, asm: UnityEditor.GraphToolkitModule}
+      data:
+        m_Guid:
+          m_Value0: 16682871511899993560
+          m_Value1: 1756153091010749499
+        m_HashGuid:
+          serializedVersion: 2
+          Hash: d875481c407785e73b64e688ee1b5f18
+        m_Version: 2
+        m_Position: {x: 1166, y: 1348.9565}
+        m_Title: 
+        m_Tooltip: 
+        m_NodePreviewModel:
+          rid: -2
+        m_State: 0
+        m_InputConstantsById:
+          m_KeyList:
+          - __option_Set Interactable
+          - Prefab
+          m_ValueList:
+          - rid: 2495803522476933261
+          - rid: 2495803522476933262
+        m_InputPortInfos:
+          expandedPortsById:
+            m_KeyList: []
+            m_ValueList: 
+        m_OutputPortInfos:
+          expandedPortsById:
+            m_KeyList: []
+            m_ValueList: 
+        m_Collapsed: 0
+        m_CurrentModeIndex: 0
+        m_ElementColor:
+          m_Color: {r: 0, g: 0, b: 0, a: 0}
+          m_HasUserColor: 0
+        m_Node:
+          rid: 2495803522476933263
+    - rid: 2495803522476933260
+      type: {class: WireModel, ns: Unity.GraphToolkit.Editor, asm: UnityEditor.GraphToolkitModule}
+      data:
+        m_Guid:
+          m_Value0: 16563117823881807781
+          m_Value1: 1623513955470817511
+        m_HashGuid:
+          serializedVersion: 2
+          Hash: a5876ad9e703dce5e738ba3b57e18716
+        m_Version: 2
+        m_FromPortReference:
+          m_NodeModelGuid:
+            m_Value0: 17669147951868376580
+            m_Value1: 7801902837547072354
+          m_NodeModelHashGuid:
+            serializedVersion: 2
+            Hash: 0476ef72726c35f562fb1a644bed456c
+          m_UniqueId: Out
+          m_PortDirection: 2
+          m_PortOrientation: 0
+          m_Title: Out
+        m_ToPortReference:
+          m_NodeModelGuid:
+            m_Value0: 16682871511899993560
+            m_Value1: 1756153091010749499
+          m_NodeModelHashGuid:
+            serializedVersion: 2
+            Hash: d875481c407785e73b64e688ee1b5f18
+          m_UniqueId: In
+          m_PortDirection: 1
+          m_PortOrientation: 0
+          m_Title: In
+    - rid: 2495803522476933261
+      type: {class: 'Constant`1[[System.Boolean, mscorlib]]', ns: Unity.GraphToolkit.Editor, asm: UnityEditor.GraphToolkitModule}
+      data:
+        m_Value: 0
+    - rid: 2495803522476933262
+      type: {class: 'Constant`1[[System.String, mscorlib]]', ns: Unity.GraphToolkit.Editor, asm: UnityEditor.GraphToolkitModule}
+      data:
+        m_Value: 
+    - rid: 2495803522476933263
+      type: {class: SetInteractable, ns: Blueprints_arquitectura_Dani_.Editor.Blueprints_arquitectura_Dani_.Scripts.Editor.Nodes, asm: Edito.Blueprints}
+      data: 
+    - rid: 2495803522476933264
+      type: {class: UserNodeModelImp, ns: Unity.GraphToolkit.Editor.Implementation, asm: UnityEditor.GraphToolkitModule}
+      data:
+        m_Guid:
+          m_Value0: 5964443805675856190
+          m_Value1: 11710266636023351049
+        m_HashGuid:
+          serializedVersion: 2
+          Hash: 3ea116500af6c55209c74739763983a2
+        m_Version: 2
+        m_Position: {x: 868.8468, y: 1539.9989}
+        m_Title: 
+        m_Tooltip: 
+        m_NodePreviewModel:
+          rid: -2
+        m_State: 0
+        m_InputConstantsById:
+          m_KeyList: []
+          m_ValueList: []
+        m_InputPortInfos:
+          expandedPortsById:
+            m_KeyList: []
+            m_ValueList: 
+        m_OutputPortInfos:
+          expandedPortsById:
+            m_KeyList: []
+            m_ValueList: 
+        m_Collapsed: 0
+        m_CurrentModeIndex: 0
+        m_ElementColor:
+          m_Color: {r: 0, g: 0, b: 0, a: 0}
+          m_HasUserColor: 0
+        m_Node:
+          rid: 2495803522476933265
+    - rid: 2495803522476933265
+      type: {class: Ref_Npc_TabernaGood_Players, ns: Blueprints_arquitectura_Dani_.Editor.Blueprints_arquitectura_Dani_.Editor.Nodes.Generated, asm: Edito.Blueprints}
+      data: 
+    - rid: 2495803522476933266
+      type: {class: WireModel, ns: Unity.GraphToolkit.Editor, asm: UnityEditor.GraphToolkitModule}
+      data:
+        m_Guid:
+          m_Value0: 15328863904368887688
+          m_Value1: 11632213954906187890
+        m_HashGuid:
+          serializedVersion: 2
+          Hash: 880737568110bbd47268863df6ec6da1
+        m_Version: 2
+        m_FromPortReference:
+          m_NodeModelGuid:
+            m_Value0: 5964443805675856190
+            m_Value1: 11710266636023351049
+          m_NodeModelHashGuid:
+            serializedVersion: 2
+            Hash: 3ea116500af6c55209c74739763983a2
+          m_UniqueId: Object
+          m_PortDirection: 2
+          m_PortOrientation: 0
+          m_Title: Object
+        m_ToPortReference:
+          m_NodeModelGuid:
+            m_Value0: 16682871511899993560
+            m_Value1: 1756153091010749499
+          m_NodeModelHashGuid:
+            serializedVersion: 2
+            Hash: d875481c407785e73b64e688ee1b5f18
+          m_UniqueId: Prefab
+          m_PortDirection: 1
+          m_PortOrientation: 0
+          m_Title: Prefab
+    - rid: 2495803522476933310
+      type: {class: WireModel, ns: Unity.GraphToolkit.Editor, asm: UnityEditor.GraphToolkitModule}
+      data:
+        m_Guid:
+          m_Value0: 535943629298597520
+          m_Value1: 1886458571724294323
+        m_HashGuid:
+          serializedVersion: 2
+          Hash: 90fef92be40d7007b3081e7b130c2e1a
+        m_Version: 2
+        m_FromPortReference:
+          m_NodeModelGuid:
+            m_Value0: 178149959046693000
+            m_Value1: 17371611174076637533
+          m_NodeModelHashGuid:
+            serializedVersion: 2
+            Hash: 8880baa171ea78025d610bf7525c14f1
+          m_UniqueId: Object
+          m_PortDirection: 2
+          m_PortOrientation: 0
+          m_Title: Object
+        m_ToPortReference:
+          m_NodeModelGuid:
+            m_Value0: 7181590789284812285
+            m_Value1: 853035447527859856
+          m_NodeModelHashGuid:
+            serializedVersion: 2
+            Hash: fdd589edc522aa6390e6b64e3897d60b
+          m_UniqueId: Prefab
+          m_PortDirection: 1
+          m_PortOrientation: 0
+          m_Title: Prefab
     - rid: 3762293820614246536
       type: {class: WireModel, ns: Unity.GraphToolkit.Editor, asm: UnityEditor.GraphToolkitModule}
       data:
@@ -144,6 +326,8 @@ MonoBehaviour:
         - rid: 5675032576920912108
         - rid: 5675032576920912109
         - rid: 5675032576920912117
+        - rid: 2495803522476933259
+        - rid: 2495803522476933264
         m_GraphWireModels:
         - rid: 5383461031663108207
         - rid: 5383461031663108210
@@ -161,7 +345,6 @@ MonoBehaviour:
         - rid: 5383461051265188136
         - rid: 5383461123058827359
         - rid: 5383461123058827364
-        - rid: 5383461145019154530
         - rid: 5383461145019154579
         - rid: 5383461145019154584
         - rid: 5383461145019154593
@@ -184,6 +367,9 @@ MonoBehaviour:
         - rid: 5675032576920912114
         - rid: 5675032576920912115
         - rid: 5675032576920912121
+        - rid: 2495803522476933260
+        - rid: 2495803522476933266
+        - rid: 2495803522476933310
         m_GraphStickyNoteModels:
         - rid: 5383461051265188024
         - rid: 5675032576920911987
@@ -200,9 +386,9 @@ MonoBehaviour:
         m_LocalSubgraphs: []
         m_LastKnownBounds:
           serializedVersion: 2
-          x: -374.4
-          y: -206.4
-          width: 3405.5999
+          x: -374
+          y: -206
+          width: 3405
           height: 2268
         m_GraphElementMetaData:
         - m_Guid:
@@ -558,14 +744,6 @@ MonoBehaviour:
           m_Category: 0
           m_Index: 27
         - m_Guid:
-            m_Value0: 16270131635554122266
-            m_Value1: 16211486035512033124
-          m_HashGuid:
-            serializedVersion: 2
-            Hash: 1a7a0c0a851ecbe1647fe63ba8c4fae0
-          m_Category: 2
-          m_Index: 16
-        - m_Guid:
             m_Value0: 1931883597894912410
             m_Value1: 1841646947832665212
           m_HashGuid:
@@ -580,7 +758,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 7ce29cf645c4bbee000c5cec3b98c6ce
           m_Category: 2
-          m_Index: 17
+          m_Index: 16
         - m_Guid:
             m_Value0: 797912893892836747
             m_Value1: 14605818383734286001
@@ -596,7 +774,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 9dfb343280ba0c7651277f3c9f7836eb
           m_Category: 2
-          m_Index: 18
+          m_Index: 17
         - m_Guid:
             m_Value0: 10895649776245303161
             m_Value1: 4332760843991569479
@@ -612,7 +790,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 274297ee39b1daba49b115e60500eed9
           m_Category: 2
-          m_Index: 19
+          m_Index: 18
         - m_Guid:
             m_Value0: 2892661970237884065
             m_Value1: 9385951220620858593
@@ -620,7 +798,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: a1864f67bccc2428e1144000e8984182
           m_Category: 2
-          m_Index: 20
+          m_Index: 19
         - m_Guid:
             m_Value0: 15528648106581161744
             m_Value1: 12041937039233047002
@@ -636,7 +814,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 737e8fd3fa9d965b1c7726c4eac49f2a
           m_Category: 2
-          m_Index: 21
+          m_Index: 20
         - m_Guid:
             m_Value0: 6963103952394932165
             m_Value1: 10878265874573426545
@@ -644,7 +822,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: c54f9e1027eaa16071ff336a2d5df796
           m_Category: 2
-          m_Index: 22
+          m_Index: 21
         - m_Guid:
             m_Value0: 14117458910269520384
             m_Value1: 8694961677382386993
@@ -676,7 +854,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 12873014ebafb425f1d6c4087eaaf4fe
           m_Category: 2
-          m_Index: 23
+          m_Index: 22
         - m_Guid:
             m_Value0: 1485822409234759696
             m_Value1: 2601213886184276698
@@ -684,7 +862,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 10c0c0e59bb39e14dac2d3663f5e1924
           m_Category: 2
-          m_Index: 24
+          m_Index: 23
         - m_Guid:
             m_Value0: 376755880085959676
             m_Value1: 9731948577751135465
@@ -700,7 +878,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: f719b97eaa3f669e55904fa1942c7d02
           m_Category: 2
-          m_Index: 25
+          m_Index: 24
         - m_Guid:
             m_Value0: 8398787392068938391
             m_Value1: 15340268857966793813
@@ -716,7 +894,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 30bc44b689a39805a322b783705a672c
           m_Category: 2
-          m_Index: 26
+          m_Index: 25
         - m_Guid:
             m_Value0: 15466761222332767742
             m_Value1: 6700946523021371537
@@ -732,7 +910,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: c54ee13ff5b1dacb496235f12b74cef5
           m_Category: 2
-          m_Index: 27
+          m_Index: 26
         - m_Guid:
             m_Value0: 1409014685697606175
             m_Value1: 4013596875185323038
@@ -764,7 +942,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 616c1bedad5a4ba8cefa1d8273a5be5e
           m_Category: 2
-          m_Index: 28
+          m_Index: 27
         - m_Guid:
             m_Value0: 10015126159701529982
             m_Value1: 4446625334627590381
@@ -772,7 +950,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 7e55bb092ee0fc8aede0babf2e96b53d
           m_Category: 2
-          m_Index: 29
+          m_Index: 28
         - m_Guid:
             m_Value0: 6315896548524712983
             m_Value1: 7072154321843389858
@@ -812,7 +990,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: e5959c5c9b670d1b40434c6581e3d8f4
           m_Category: 2
-          m_Index: 30
+          m_Index: 29
         - m_Guid:
             m_Value0: 8760030989989270800
             m_Value1: 12063995555920937503
@@ -820,7 +998,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 1055b9d3c5e191791f028f520aec6ba7
           m_Category: 2
-          m_Index: 31
+          m_Index: 30
         - m_Guid:
             m_Value0: 2886749270942405084
             m_Value1: 11493884455249704156
@@ -828,7 +1006,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: dcd123d22acb0f28dcf48acc037b829f
           m_Category: 2
-          m_Index: 32
+          m_Index: 31
         - m_Guid:
             m_Value0: 17371922580540968689
             m_Value1: 7114643388082209918
@@ -844,7 +1022,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 148e684ec8f2c7844268ed182fa2276a
           m_Category: 2
-          m_Index: 33
+          m_Index: 32
         - m_Guid:
             m_Value0: 1072413880493380673
             m_Value1: 11756160192392615026
@@ -852,7 +1030,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 4194010fbefae10e7254267e684526a3
           m_Category: 2
-          m_Index: 34
+          m_Index: 33
         - m_Guid:
             m_Value0: 9351406993889155978
             m_Value1: 5166508837546468600
@@ -868,7 +1046,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 6f83527d6b25b5b2b3bd5f1eb8b8a42c
           m_Category: 2
-          m_Index: 35
+          m_Index: 34
         - m_Guid:
             m_Value0: 11309333402322457388
             m_Value1: 5699924360112070518
@@ -892,7 +1070,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 1f09657c66ab5b823541c247f413ccc8
           m_Category: 2
-          m_Index: 36
+          m_Index: 35
         - m_Guid:
             m_Value0: 3520707519261838286
             m_Value1: 9598429832940280527
@@ -900,7 +1078,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: ce0ba6d3d510dc30cfdaea1114793485
           m_Category: 2
-          m_Index: 37
+          m_Index: 36
         - m_Guid:
             m_Value0: 16716281731896680571
             m_Value1: 2903926846820688815
@@ -916,7 +1094,47 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: afd3ddd6437fd4e363a9eb28db0a017c
           m_Category: 2
+          m_Index: 37
+        - m_Guid:
+            m_Value0: 16682871511899993560
+            m_Value1: 1756153091010749499
+          m_HashGuid:
+            serializedVersion: 2
+            Hash: d875481c407785e73b64e688ee1b5f18
+          m_Category: 0
+          m_Index: 50
+        - m_Guid:
+            m_Value0: 16563117823881807781
+            m_Value1: 1623513955470817511
+          m_HashGuid:
+            serializedVersion: 2
+            Hash: a5876ad9e703dce5e738ba3b57e18716
+          m_Category: 2
           m_Index: 38
+        - m_Guid:
+            m_Value0: 5964443805675856190
+            m_Value1: 11710266636023351049
+          m_HashGuid:
+            serializedVersion: 2
+            Hash: 3ea116500af6c55209c74739763983a2
+          m_Category: 0
+          m_Index: 51
+        - m_Guid:
+            m_Value0: 15328863904368887688
+            m_Value1: 11632213954906187890
+          m_HashGuid:
+            serializedVersion: 2
+            Hash: 880737568110bbd47268863df6ec6da1
+          m_Category: 2
+          m_Index: 39
+        - m_Guid:
+            m_Value0: 535943629298597520
+            m_Value1: 1886458571724294323
+          m_HashGuid:
+            serializedVersion: 2
+            Hash: 90fef92be40d7007b3081e7b130c2e1a
+          m_Category: 2
+          m_Index: 40
         m_EntryPoint:
           rid: 5383461031663108175
         m_Graph:
@@ -1729,7 +1947,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: 0a7ec6ebbb78b5d2c1f46863cb50eb3d
         m_Version: 2
-        m_Position: {x: 1761.4175, y: 1306.2042}
+        m_Position: {x: 2237.561, y: 1284.9241}
         m_Title: 
         m_Tooltip: 
         m_NodePreviewModel:
@@ -1852,7 +2070,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: 753936a013c581d367cb04f000793805
         m_Version: 2
-        m_Position: {x: 1986.8375, y: 1251.5931}
+        m_Position: {x: 2462.981, y: 1230.313}
         m_Title: 
         m_Tooltip: 
         m_NodePreviewModel:
@@ -1901,7 +2119,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: 67282b8474a0bafea643d9d4db5acd24
         m_Version: 2
-        m_Position: {x: 1548.8615, y: 1253.0282}
+        m_Position: {x: 2025.005, y: 1231.748}
         m_Title: 
         m_Tooltip: 
         m_NodePreviewModel:
@@ -2476,7 +2694,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: e09014508798a95b3b6fb4a1ceb1f7a0
         m_Version: 2
-        m_Position: {x: 1457.1039, y: 1429.6423}
+        m_Position: {x: 1933.2474, y: 1408.3622}
         m_Title: 
         m_Tooltip: 
         m_NodePreviewModel:
@@ -2664,38 +2882,6 @@ MonoBehaviour:
     - rid: 5383461145019154529
       type: {class: Ref_Go_TabernaGood_DiePlayers, ns: Blueprints_arquitectura_Dani_.Editor.Blueprints_arquitectura_Dani_.Editor.Nodes.Generated, asm: Edito.Blueprints}
       data: 
-    - rid: 5383461145019154530
-      type: {class: WireModel, ns: Unity.GraphToolkit.Editor, asm: UnityEditor.GraphToolkitModule}
-      data:
-        m_Guid:
-          m_Value0: 16270131635554122266
-          m_Value1: 16211486035512033124
-        m_HashGuid:
-          serializedVersion: 2
-          Hash: 1a7a0c0a851ecbe1647fe63ba8c4fae0
-        m_Version: 2
-        m_FromPortReference:
-          m_NodeModelGuid:
-            m_Value0: 178149959046693000
-            m_Value1: 17371611174076637533
-          m_NodeModelHashGuid:
-            serializedVersion: 2
-            Hash: 8880baa171ea78025d610bf7525c14f1
-          m_UniqueId: Object
-          m_PortDirection: 2
-          m_PortOrientation: 0
-          m_Title: Object
-        m_ToPortReference:
-          m_NodeModelGuid:
-            m_Value0: 7181590789284812285
-            m_Value1: 853035447527859856
-          m_NodeModelHashGuid:
-            serializedVersion: 2
-            Hash: fdd589edc522aa6390e6b64e3897d60b
-          m_UniqueId: Prefab
-          m_PortDirection: 1
-          m_PortOrientation: 0
-          m_Title: Prefab
     - rid: 5383461145019154578
       type: {class: UserNodeModelImp, ns: Unity.GraphToolkit.Editor.Implementation, asm: UnityEditor.GraphToolkitModule}
       data:
@@ -3234,7 +3420,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: fe5deea262f9a4d691e8930b5c8bfe5c
         m_Version: 2
-        m_Position: {x: 1152.2147, y: 1253.201}
+        m_Position: {x: 1628.3583, y: 1231.9209}
         m_Title: 
         m_Tooltip: 
         m_NodePreviewModel:
