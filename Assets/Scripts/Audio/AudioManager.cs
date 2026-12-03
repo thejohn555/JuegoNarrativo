@@ -2,6 +2,7 @@ using Assets.Scripts.EventBuses;
 using Assets.Scripts.EventBuses.Events;
 using Audio.Enums;
 using EventBuses;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -12,8 +13,8 @@ public class AudioManager : Singleton<AudioManager>
 
     //source
     private AudioSource MusicSource;
-    private AudioSource AmbienceSource;
 
+    private AudioSource AmbienceSource;
 
     public override void Awake()
     {
@@ -21,13 +22,12 @@ public class AudioManager : Singleton<AudioManager>
 
         MusicSource = transform.Find("MusicSource").GetComponent<AudioSource>();
         AmbienceSource = transform.Find("AmbienceSource").GetComponent<AudioSource>();
-
     }
 
     private void Start()
     {
         eventBus.Subscribe<OnMusicPlay>(PlayMusic);
-        eventBus.Subscribe<OnSFXPlay>(PlayAmbience);
+        eventBus.Subscribe<OnSFXPlay>(PlaySFX);
     }
 
     private void PlayMusic(OnMusicPlay args)
@@ -43,20 +43,26 @@ public class AudioManager : Singleton<AudioManager>
         }
     }
 
-    private void PlayAmbience(OnSFXPlay args)
+    private void PlaySFX(OnSFXPlay args)
     {
         if (args.audioEvent == AudioEventsID.NULL)
         {
-            //audioSource.PlayOneShot(audioDB.SfxList[args.sfxClip]);
+            args.audioSource.PlayOneShot(audioDB.SfxList[args.sfxClip]);
         }
         else
         {
-            //args.audioEvent.Play();
+            audioDB.EventList[args.audioEvent].Play(args.audioSource, audioDB, StartCoroutine);
+            
         }
     }
 
     public AudioDB GetDatabase()
     {
         return audioDB;
+    }
+
+    private IEnumerator iddd()
+    {
+        yield return null;
     }
 }

@@ -10,8 +10,8 @@ public class Outliner : MonoBehaviour
     private Color interactionOutlineColor = Color.yellow;
     private bool interactionHighlight;
 
-    [SerializeField, Range(1f, 1.5f)]
-    private float outlineWidth = 1.1f;
+    [SerializeField]
+    private Sprite outlineSprite;
 
     private SpriteRenderer sourceRenderer;
     private SpriteRenderer outlineRenderer;
@@ -43,12 +43,12 @@ public class Outliner : MonoBehaviour
         UpdateOutline();
     }
 
-    public float OutlineWidth
+    public Sprite OutlineSprite
     {
-        get => outlineWidth;
+        get => outlineSprite;
         set
         {
-            outlineWidth = value;
+            outlineSprite = value;
             UpdateOutline();
         }
     }
@@ -63,7 +63,7 @@ public class Outliner : MonoBehaviour
             return;
         }
 
-        // Creamos la copia del sprite.
+        // El sprite del contorno se configura desde la fábrica.
         outlineObject = new GameObject("Outline");
         outlineObject.transform.SetParent(sourceRenderer.transform, false);
         outlineObject.transform.localPosition = Vector3.zero;
@@ -73,7 +73,7 @@ public class Outliner : MonoBehaviour
         outlineRenderer = outlineObject.AddComponent<SpriteRenderer>();
 
         // Copiamos la configuración visual del sprite original.
-        outlineRenderer.sprite = sourceRenderer.sprite;
+        outlineRenderer.sprite = outlineSprite;
         outlineRenderer.flipX = sourceRenderer.flipX;
         outlineRenderer.flipY = sourceRenderer.flipY;
         outlineRenderer.drawMode = sourceRenderer.drawMode;
@@ -89,8 +89,7 @@ public class Outliner : MonoBehaviour
         if (sourceRenderer == null || outlineRenderer == null)
             return;
 
-        // Actualizamos la copia si cambia el sprite original.
-        outlineRenderer.sprite = sourceRenderer.sprite;
+        // Conservamos el sprite independiente y sincronizamos su presentación.
         outlineRenderer.flipX = sourceRenderer.flipX;
         outlineRenderer.flipY = sourceRenderer.flipY;
         outlineRenderer.enabled = sourceRenderer.enabled;
@@ -108,8 +107,7 @@ public class Outliner : MonoBehaviour
 
         outlineRenderer.color = interactionHighlight ? interactionOutlineColor : outlineColor;
 
-        outlineRenderer.transform.localScale =
-            Vector3.one * Mathf.Max(1f, outlineWidth);
+        outlineRenderer.transform.localScale = Vector3.one;
     }
 
     private void OnDestroy()

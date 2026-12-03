@@ -79,7 +79,7 @@ namespace DialogueGraph.Editor
         protected override void OnDefinePorts(IPortDefinitionContext context)
         {
             context.AddInputPort(PortNames.PortInput).Build();
-            context.AddOutputPort(PortNames.PortInput).Build();
+            context.AddOutputPort(PortNames.PortOutput).Build();
 
             context.AddInputPort<string>(PortNames.PortEventText).Build();
         }

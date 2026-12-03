@@ -204,4 +204,4 @@ MonoBehaviour:
   transitionCanvasGroup: {fileID: 8527442019159758722}
   transitionDuration: 1
   levelScenesToFade:
-  - TabernaTest2
+  - TabernaGood

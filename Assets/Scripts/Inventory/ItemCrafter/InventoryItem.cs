@@ -7,7 +7,7 @@ using UnityEngine;
 public readonly struct InventoryItem 
 {
     public readonly GameObject prefab;
-    public readonly Sprite icon; // sprite del SpriteRenderer del prefab (cacheado)
+    public readonly Sprite icon; // sprite del SpriteRenderer del prefab 
     public readonly string guid; // BlueprintItemId del prefab
 
     public InventoryItem(GameObject _prefab)
@@ -17,6 +17,8 @@ public readonly struct InventoryItem
         guid = GetGuid(_prefab);
     }
 
+    public string Description => GetDescription(prefab);
+    
     public bool IsEmpty => prefab == null;
 
     // Nombre visible: el del propio prefab
@@ -30,7 +32,7 @@ public readonly struct InventoryItem
             return null;
         }
 
-        // Icono personalizado para el inventario (tiene prioridad)
+        // Icono personalizado para el inventario 
         if (prefab.TryGetComponent<CollectableObject>(out var collectable) && collectable.inventoryIcon != null)
         {
             return collectable.inventoryIcon;
@@ -38,5 +40,15 @@ public readonly struct InventoryItem
 
         SpriteRenderer spriteRenderer = prefab.GetComponentInChildren<SpriteRenderer>();
         return spriteRenderer != null ? spriteRenderer.sprite : null;
+    }
+
+    private static string GetDescription(GameObject prefab)
+    {
+        if (prefab != null && prefab.TryGetComponent<CollectableObject>(out var collectable))
+        {
+            return collectable.itemDescription;
+        }
+        
+        return "";
     }
 }

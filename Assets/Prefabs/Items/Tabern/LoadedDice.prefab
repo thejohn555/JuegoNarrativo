@@ -73,6 +73,7 @@ MonoBehaviour:
   ingredientA: {fileID: 8520369407981150369, guid: 6b3fb1c12978eeb43bfa9c093286b2d3, type: 3}
   ingredientB: {fileID: 9207451370440653793, guid: 85699bffd616e3a4a8ecb4d0e930ff79, type: 3}
   itemIcon: {fileID: 0}
+  itemDescription: With the weight shifted, this should tip the odds in my favor.
 --- !u!114 &3092103939976837574
 MonoBehaviour:
   m_ObjectHideFlags: 0
