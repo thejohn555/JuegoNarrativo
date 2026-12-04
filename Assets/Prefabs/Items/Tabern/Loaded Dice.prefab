@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 3815652773003966946}
   - component: {fileID: 3092103939976837574}
   m_Layer: 0
-  m_Name: LoadedDice
+  m_Name: Loaded Dice
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
