@@ -19,6 +19,144 @@ MonoBehaviour:
     RefIds:
     - rid: -2
       type: {class: , ns: , asm: }
+    - rid: 326357131861950549
+      type: {class: UserNodeModelImp, ns: Unity.GraphToolkit.Editor.Implementation, asm: UnityEditor.GraphToolkitModule}
+      data:
+        m_Guid:
+          m_Value0: 8438056056430079323
+          m_Value1: 12062666612418712228
+        m_HashGuid:
+          serializedVersion: 2
+          Hash: 5b2d59ce46ff1975a4922e8d5f3367a7
+        m_Version: 2
+        m_Position: {x: 24.839996, y: 320.16003}
+        m_Title: 
+        m_Tooltip: 
+        m_NodePreviewModel:
+          rid: -2
+        m_State: 0
+        m_InputConstantsById:
+          m_KeyList: []
+          m_ValueList: []
+        m_InputPortInfos:
+          expandedPortsById:
+            m_KeyList: []
+            m_ValueList: 
+        m_OutputPortInfos:
+          expandedPortsById:
+            m_KeyList: []
+            m_ValueList: 
+        m_Collapsed: 0
+        m_CurrentModeIndex: 0
+        m_ElementColor:
+          m_Color: {r: 0, g: 0, b: 0, a: 0}
+          m_HasUserColor: 0
+        m_Node:
+          rid: 326357131861950550
+    - rid: 326357131861950550
+      type: {class: Ref_Go_TabernaGood_Die_Players, ns: Blueprints_arquitectura_Dani_.Editor.Blueprints_arquitectura_Dani_.Editor.Nodes.Generated, asm: Edito.Blueprints}
+      data: 
+    - rid: 326357131861950551
+      type: {class: WireModel, ns: Unity.GraphToolkit.Editor, asm: UnityEditor.GraphToolkitModule}
+      data:
+        m_Guid:
+          m_Value0: 1372652873624304107
+          m_Value1: 7494324576376698857
+        m_HashGuid:
+          serializedVersion: 2
+          Hash: ebb94b1484a40c13e9b769de7e300168
+        m_Version: 2
+        m_FromPortReference:
+          m_NodeModelGuid:
+            m_Value0: 8438056056430079323
+            m_Value1: 12062666612418712228
+          m_NodeModelHashGuid:
+            serializedVersion: 2
+            Hash: 5b2d59ce46ff1975a4922e8d5f3367a7
+          m_UniqueId: Object
+          m_PortDirection: 2
+          m_PortOrientation: 0
+          m_Title: Object
+        m_ToPortReference:
+          m_NodeModelGuid:
+            m_Value0: 6696404214423401449
+            m_Value1: 724125048511530788
+          m_NodeModelHashGuid:
+            serializedVersion: 2
+            Hash: e9b322692768ee5c24077e21e59b0c0a
+          m_UniqueId: Prefab
+          m_PortDirection: 1
+          m_PortOrientation: 0
+          m_Title: Prefab
+    - rid: 326357131861950552
+      type: {class: UserNodeModelImp, ns: Unity.GraphToolkit.Editor.Implementation, asm: UnityEditor.GraphToolkitModule}
+      data:
+        m_Guid:
+          m_Value0: 10183692737142415747
+          m_Value1: 7507900282304520257
+        m_HashGuid:
+          serializedVersion: 2
+          Hash: 836119c396be538d41e0d037876b3168
+        m_Version: 2
+        m_Position: {x: 100.21713, y: 1499.1403}
+        m_Title: 
+        m_Tooltip: 
+        m_NodePreviewModel:
+          rid: -2
+        m_State: 0
+        m_InputConstantsById:
+          m_KeyList: []
+          m_ValueList: []
+        m_InputPortInfos:
+          expandedPortsById:
+            m_KeyList: []
+            m_ValueList: 
+        m_OutputPortInfos:
+          expandedPortsById:
+            m_KeyList: []
+            m_ValueList: 
+        m_Collapsed: 0
+        m_CurrentModeIndex: 0
+        m_ElementColor:
+          m_Color: {r: 0, g: 0, b: 0, a: 0}
+          m_HasUserColor: 0
+        m_Node:
+          rid: 326357131861950553
+    - rid: 326357131861950553
+      type: {class: Ref_Go_TabernaGood_Die_Players, ns: Blueprints_arquitectura_Dani_.Editor.Blueprints_arquitectura_Dani_.Editor.Nodes.Generated, asm: Edito.Blueprints}
+      data: 
+    - rid: 326357131861950554
+      type: {class: WireModel, ns: Unity.GraphToolkit.Editor, asm: UnityEditor.GraphToolkitModule}
+      data:
+        m_Guid:
+          m_Value0: 2722242403889636152
+          m_Value1: 9145073473298624575
+        m_HashGuid:
+          serializedVersion: 2
+          Hash: 38e358140b59c7253ff0cf0cdfd3e97e
+        m_Version: 2
+        m_FromPortReference:
+          m_NodeModelGuid:
+            m_Value0: 10183692737142415747
+            m_Value1: 7507900282304520257
+          m_NodeModelHashGuid:
+            serializedVersion: 2
+            Hash: 836119c396be538d41e0d037876b3168
+          m_UniqueId: Object
+          m_PortDirection: 2
+          m_PortOrientation: 0
+          m_Title: Object
+        m_ToPortReference:
+          m_NodeModelGuid:
+            m_Value0: 7181590789284812285
+            m_Value1: 853035447527859856
+          m_NodeModelHashGuid:
+            serializedVersion: 2
+            Hash: fdd589edc522aa6390e6b64e3897d60b
+          m_UniqueId: Prefab
+          m_PortDirection: 1
+          m_PortOrientation: 0
+          m_Title: Prefab
     - rid: 3762293820614246536
       type: {class: WireModel, ns: Unity.GraphToolkit.Editor, asm: UnityEditor.GraphToolkitModule}
       data:
@@ -106,7 +244,7 @@ MonoBehaviour:
         - rid: 5383461051265187986
         - rid: 5383461051265187989
         - rid: 5383461051265188010
-        - rid: 5383461051265188016
+        - rid: -2
         - rid: 5383461051265188051
         - rid: 5383461051265188057
         - rid: 5383461051265188071
@@ -121,7 +259,7 @@ MonoBehaviour:
         - rid: 5383461123058827362
         - rid: 5383461145019154519
         - rid: 5383461145019154524
-        - rid: 5383461145019154528
+        - rid: -2
         - rid: 5383461145019154578
         - rid: 5383461145019154583
         - rid: 5383461145019154591
@@ -144,6 +282,8 @@ MonoBehaviour:
         - rid: 5675032576920912108
         - rid: 5675032576920912109
         - rid: 5675032576920912117
+        - rid: 326357131861950549
+        - rid: 326357131861950552
         m_GraphWireModels:
         - rid: 5383461031663108207
         - rid: 5383461031663108210
@@ -151,7 +291,7 @@ MonoBehaviour:
         - rid: 5383461031663108226
         - rid: 3762293820614246536
         - rid: 5383461051265187990
-        - rid: 5383461051265188018
+        - rid: -2
         - rid: 5383461051265188085
         - rid: 5383461051265188094
         - rid: 5383461051265188122
@@ -161,7 +301,7 @@ MonoBehaviour:
         - rid: 5383461051265188136
         - rid: 5383461123058827359
         - rid: 5383461123058827364
-        - rid: 5383461145019154530
+        - rid: -2
         - rid: 5383461145019154579
         - rid: 5383461145019154584
         - rid: 5383461145019154593
@@ -184,6 +324,8 @@ MonoBehaviour:
         - rid: 5675032576920912114
         - rid: 5675032576920912115
         - rid: 5675032576920912121
+        - rid: 326357131861950551
+        - rid: 326357131861950554
         m_GraphStickyNoteModels:
         - rid: 5383461051265188024
         - rid: 5675032576920911987
@@ -200,9 +342,9 @@ MonoBehaviour:
         m_LocalSubgraphs: []
         m_LastKnownBounds:
           serializedVersion: 2
-          x: -374
-          y: -206
-          width: 3405
+          x: -374.4
+          y: -206.4
+          width: 3405.5999
           height: 2268
         m_GraphElementMetaData:
         - m_Guid:
@@ -917,6 +1059,38 @@ MonoBehaviour:
             Hash: afd3ddd6437fd4e363a9eb28db0a017c
           m_Category: 2
           m_Index: 38
+        - m_Guid:
+            m_Value0: 8438056056430079323
+            m_Value1: 12062666612418712228
+          m_HashGuid:
+            serializedVersion: 2
+            Hash: 5b2d59ce46ff1975a4922e8d5f3367a7
+          m_Category: 0
+          m_Index: 50
+        - m_Guid:
+            m_Value0: 1372652873624304107
+            m_Value1: 7494324576376698857
+          m_HashGuid:
+            serializedVersion: 2
+            Hash: ebb94b1484a40c13e9b769de7e300168
+          m_Category: 2
+          m_Index: 39
+        - m_Guid:
+            m_Value0: 10183692737142415747
+            m_Value1: 7507900282304520257
+          m_HashGuid:
+            serializedVersion: 2
+            Hash: 836119c396be538d41e0d037876b3168
+          m_Category: 0
+          m_Index: 51
+        - m_Guid:
+            m_Value0: 2722242403889636152
+            m_Value1: 9145073473298624575
+          m_HashGuid:
+            serializedVersion: 2
+            Hash: 38e358140b59c7253ff0cf0cdfd3e97e
+          m_Category: 2
+          m_Index: 40
         m_EntryPoint:
           rid: 5383461031663108175
         m_Graph:
@@ -1630,75 +1804,6 @@ MonoBehaviour:
     - rid: 5383461051265188014
       type: {class: SetInteractable, ns: Blueprints_arquitectura_Dani_.Editor.Blueprints_arquitectura_Dani_.Scripts.Editor.Nodes, asm: Edito.Blueprints}
       data: 
-    - rid: 5383461051265188016
-      type: {class: UserNodeModelImp, ns: Unity.GraphToolkit.Editor.Implementation, asm: UnityEditor.GraphToolkitModule}
-      data:
-        m_Guid:
-          m_Value0: 16556263918392667999
-          m_Value1: 8203201158307675351
-        m_HashGuid:
-          serializedVersion: 2
-          Hash: 5f6f699f50aac3e5d77c00b6fd9fd771
-        m_Version: 2
-        m_Position: {x: 33.350037, y: 309.35004}
-        m_Title: 
-        m_Tooltip: 
-        m_NodePreviewModel:
-          rid: -2
-        m_State: 0
-        m_InputConstantsById:
-          m_KeyList: []
-          m_ValueList: []
-        m_InputPortInfos:
-          expandedPortsById:
-            m_KeyList: []
-            m_ValueList: 
-        m_OutputPortInfos:
-          expandedPortsById:
-            m_KeyList: []
-            m_ValueList: 
-        m_Collapsed: 0
-        m_CurrentModeIndex: 0
-        m_ElementColor:
-          m_Color: {r: 0, g: 0, b: 0, a: 0}
-          m_HasUserColor: 0
-        m_Node:
-          rid: 5383461051265188017
-    - rid: 5383461051265188017
-      type: {class: Ref_Go_TabernaGood_DiePlayers, ns: Blueprints_arquitectura_Dani_.Editor.Blueprints_arquitectura_Dani_.Editor.Nodes.Generated, asm: Edito.Blueprints}
-      data: 
-    - rid: 5383461051265188018
-      type: {class: WireModel, ns: Unity.GraphToolkit.Editor, asm: UnityEditor.GraphToolkitModule}
-      data:
-        m_Guid:
-          m_Value0: 9771978336194232119
-          m_Value1: 18372837501449945025
-        m_HashGuid:
-          serializedVersion: 2
-          Hash: 377fabc9850a9d87c13fe6355d6ef9fe
-        m_Version: 2
-        m_FromPortReference:
-          m_NodeModelGuid:
-            m_Value0: 16556263918392667999
-            m_Value1: 8203201158307675351
-          m_NodeModelHashGuid:
-            serializedVersion: 2
-            Hash: 5f6f699f50aac3e5d77c00b6fd9fd771
-          m_UniqueId: Object
-          m_PortDirection: 2
-          m_PortOrientation: 0
-          m_Title: Object
-        m_ToPortReference:
-          m_NodeModelGuid:
-            m_Value0: 6696404214423401449
-            m_Value1: 724125048511530788
-          m_NodeModelHashGuid:
-            serializedVersion: 2
-            Hash: e9b322692768ee5c24077e21e59b0c0a
-          m_UniqueId: Prefab
-          m_PortDirection: 1
-          m_PortOrientation: 0
-          m_Title: Prefab
     - rid: 5383461051265188024
       type: {class: StickyNoteModel, ns: Unity.GraphToolkit.Editor, asm: UnityEditor.GraphToolkitModule}
       data:
@@ -2627,75 +2732,6 @@ MonoBehaviour:
     - rid: 5383461145019154527
       type: {class: SetPlayerMovement, ns: Blueprints_arquitectura_Dani_.Editor.Blueprints_arquitectura_Dani_.Scripts.Editor.Nodes, asm: Edito.Blueprints}
       data: 
-    - rid: 5383461145019154528
-      type: {class: UserNodeModelImp, ns: Unity.GraphToolkit.Editor.Implementation, asm: UnityEditor.GraphToolkitModule}
-      data:
-        m_Guid:
-          m_Value0: 178149959046693000
-          m_Value1: 17371611174076637533
-        m_HashGuid:
-          serializedVersion: 2
-          Hash: 8880baa171ea78025d610bf7525c14f1
-        m_Version: 2
-        m_Position: {x: 102.28627, y: 1497.2545}
-        m_Title: 
-        m_Tooltip: 
-        m_NodePreviewModel:
-          rid: -2
-        m_State: 0
-        m_InputConstantsById:
-          m_KeyList: []
-          m_ValueList: []
-        m_InputPortInfos:
-          expandedPortsById:
-            m_KeyList: []
-            m_ValueList: 
-        m_OutputPortInfos:
-          expandedPortsById:
-            m_KeyList: []
-            m_ValueList: 
-        m_Collapsed: 0
-        m_CurrentModeIndex: 0
-        m_ElementColor:
-          m_Color: {r: 0, g: 0, b: 0, a: 0}
-          m_HasUserColor: 0
-        m_Node:
-          rid: 5383461145019154529
-    - rid: 5383461145019154529
-      type: {class: Ref_Go_TabernaGood_DiePlayers, ns: Blueprints_arquitectura_Dani_.Editor.Blueprints_arquitectura_Dani_.Editor.Nodes.Generated, asm: Edito.Blueprints}
-      data: 
-    - rid: 5383461145019154530
-      type: {class: WireModel, ns: Unity.GraphToolkit.Editor, asm: UnityEditor.GraphToolkitModule}
-      data:
-        m_Guid:
-          m_Value0: 16270131635554122266
-          m_Value1: 16211486035512033124
-        m_HashGuid:
-          serializedVersion: 2
-          Hash: 1a7a0c0a851ecbe1647fe63ba8c4fae0
-        m_Version: 2
-        m_FromPortReference:
-          m_NodeModelGuid:
-            m_Value0: 178149959046693000
-            m_Value1: 17371611174076637533
-          m_NodeModelHashGuid:
-            serializedVersion: 2
-            Hash: 8880baa171ea78025d610bf7525c14f1
-          m_UniqueId: Object
-          m_PortDirection: 2
-          m_PortOrientation: 0
-          m_Title: Object
-        m_ToPortReference:
-          m_NodeModelGuid:
-            m_Value0: 7181590789284812285
-            m_Value1: 853035447527859856
-          m_NodeModelHashGuid:
-            serializedVersion: 2
-            Hash: fdd589edc522aa6390e6b64e3897d60b
-          m_UniqueId: Prefab
-          m_PortDirection: 1
-          m_PortOrientation: 0
-          m_Title: Prefab
     - rid: 5383461145019154578
       type: {class: UserNodeModelImp, ns: Unity.GraphToolkit.Editor.Implementation, asm: UnityEditor.GraphToolkitModule}
       data:

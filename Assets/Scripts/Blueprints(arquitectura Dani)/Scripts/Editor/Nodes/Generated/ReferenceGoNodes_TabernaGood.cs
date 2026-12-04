@@ -9,8 +9,8 @@ namespace Blueprints_arquitectura_Dani_.Editor.Blueprints_arquitectura_Dani_.Edi
     { public override string Key => "Ale"; }
     [Serializable]
     [Node(categoryPath:"Nodes/TabernaGood/Nodes/References/GameObject")]
-    public class Ref_Go_TabernaGood_DiePlayers : ReferenceNode
-    { public override string Key => "DiePlayers"; }
+    public class Ref_Go_TabernaGood_Die_Players : ReferenceNode
+    { public override string Key => "Die Players"; }
     [Serializable]
     [Node(categoryPath:"Nodes/TabernaGood/Nodes/References/GameObject")]
     public class Ref_Go_TabernaGood_Coins : ReferenceNode
