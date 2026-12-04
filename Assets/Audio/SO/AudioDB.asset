@@ -18,6 +18,8 @@ MonoBehaviour:
     value: {fileID: 8300000, guid: e63f117561c997f40a74546b7ad2fb3f, type: 3}
   - key: 2
     value: {fileID: 8300000, guid: e873e882361a357478fa11ee091722ee, type: 3}
+  - key: 3
+    value: {fileID: 8300000, guid: a2b12ef5b0d34494da95ff15f35e21fb, type: 3}
   eventList:
   - key: 1
     value: {fileID: 11400000, guid: 08ef1e8e192a182479ba3cb81759b580, type: 2}
