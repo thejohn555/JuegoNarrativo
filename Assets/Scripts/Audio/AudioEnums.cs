@@ -42,13 +42,14 @@ namespace Audio.Enums
     public enum AudioEventsID
     {
         NULL,
-        TabernAmbienceEvent
+        TabernAmbienceEvent,
+        Footsteps
     }
 
     public enum AudioBankID
     {
         NULL,
-        FloorBank,
+        StepsBank,
         ItemBank
     }
 

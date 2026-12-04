@@ -19,15 +19,19 @@ public class AudioEvent : ScriptableObject
     [SerializeField] private AudioBankID bankType;
     [SerializeField] public bool loop;
 
-    private int varValue = 0;
-    private Dictionary<int, List<AudioClip>> bankValue = new Dictionary<int, List<AudioClip>>();
-
+    public AudioBankID BankType
+    {
+        get
+        {
+            return bankType;
+        }
+    }
     public void Initialize()
     {
        //eventBus.Subscribe<OnAudioVarChange<AudioEnums>>();
     }
 
-    public void Play(AudioSource audioSource, Func<IEnumerator, Coroutine> coroutineMethod)
+    public void Play(AudioSource audioSource, Func<IEnumerator, Coroutine> coroutineMethod,int sfxCountBank)
     {
             switch (usingAudioBank)
             {
@@ -37,18 +41,18 @@ public class AudioEvent : ScriptableObject
 
                         case SoundOptions.Sequentially:
 
-                            coroutineMethod.Invoke(SequentialAudio(audioSource));
+                            coroutineMethod.Invoke(SequentialAudio(audioSource,sfxCountBank));
                             break;
 
                         case SoundOptions.Random:
 
-                            int index = UnityEngine.Random.Range(0, bankValue[varValue].Count);
-                            eventBus.Publish<OnSFXPlay>(new OnSFXPlay(bankValue[varValue][index], audioSource));
+                            int index = UnityEngine.Random.Range(0, sfxCountBank);
+                            eventBus.Publish<OnSFXPlay>(new OnSFXPlay(bankType, audioSource,index));
 
                             break;
 
                         case SoundOptions.Single:
-                            eventBus.Publish<OnSFXPlay>(new OnSFXPlay(bankValue[varValue][0], audioSource));
+                            eventBus.Publish<OnSFXPlay>(new OnSFXPlay(bankType, audioSource,0));
                             break;
                     }
 
@@ -59,7 +63,7 @@ public class AudioEvent : ScriptableObject
                     { 
                         case SoundOptions.Sequentially:
 
-                            coroutineMethod.Invoke(SequentialAudio(audioSource));
+                            coroutineMethod.Invoke(SequentialAudio(audioSource,sfxCountBank));
                             break;
 
                         case SoundOptions.Random:
@@ -80,7 +84,7 @@ public class AudioEvent : ScriptableObject
 
     }
 
-    private IEnumerator SequentialAudio( AudioSource audioSource)
+    private IEnumerator SequentialAudio( AudioSource audioSource, int sfxCountBank)
     {
         if(usingAudioBank == false)
         {
@@ -92,9 +96,9 @@ public class AudioEvent : ScriptableObject
         }
         else
         {
-            for (int i = 0; i < bankValue[varValue].Count; i++)
+            for (int i = 0; i < sfxCountBank; i++)
             {
-                eventBus.Publish<OnSFXPlay>(new OnSFXPlay(bankValue[varValue][i], audioSource));
+                eventBus.Publish<OnSFXPlay>(new OnSFXPlay(bankType, audioSource,i));
                 yield return new WaitForSeconds(sfx[i].length);
             }
         }

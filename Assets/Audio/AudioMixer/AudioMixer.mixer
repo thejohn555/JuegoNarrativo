@@ -276,6 +276,7 @@ AudioMixerSnapshotController:
   m_AudioMixer: {fileID: 24100000}
   m_SnapshotID: c32b95d5824d30d4f8ad62aeeab26e3e
   m_FloatValues:
+    44e86ce192a7a124f86c30ab3d95a097: 7.181763
     f6f7a90304607b740a06e54221b22e8b: 20
     78b6aa037843292438445892b45abade: 0
     1f3c0613f7f962b45bc6dae531f12bf1: 0.1

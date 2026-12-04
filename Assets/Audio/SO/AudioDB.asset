@@ -23,6 +23,8 @@ MonoBehaviour:
   eventList:
   - key: 1
     value: {fileID: 11400000, guid: 08ef1e8e192a182479ba3cb81759b580, type: 2}
+  - key: 2
+    value: {fileID: 11400000, guid: 43c6c7b5758c3b242b250a0feb849e6a, type: 2}
   audioBanks:
   - key: 2
     value:
@@ -38,3 +40,26 @@ MonoBehaviour:
     - key: 3
       value:
       - {fileID: 8300000, guid: 82f28c579d7986240960ec43b70b7cc2, type: 3}
+  - key: 1
+    value:
+    - key: 0
+      value:
+      - {fileID: 8300000, guid: 8d6af7776f40ef84ea869058e7084421, type: 3}
+      - {fileID: 8300000, guid: 4d7f84b711baba64a97ead1e66ff07ae, type: 3}
+      - {fileID: 8300000, guid: 6656f9c9a6f7383448a37e677f98e551, type: 3}
+      - {fileID: 8300000, guid: 7c35c9e25124e0441891e215915e45d7, type: 3}
+      - {fileID: 8300000, guid: aa851eb12a66f634bad9af2a8c6bb38d, type: 3}
+      - {fileID: 8300000, guid: 4040802999cd2934aa22631a78cc593a, type: 3}
+      - {fileID: 8300000, guid: 1f0b7d04fdb851343b78d0c5f69060fd, type: 3}
+      - {fileID: 8300000, guid: 20d25cc589c67974f88ab5a46d900483, type: 3}
+      - {fileID: 8300000, guid: 7a4a86429a4ff7340a4b992c0faf0011, type: 3}
+      - {fileID: 8300000, guid: 60092929816b98a48a35b4e930d21f0b, type: 3}
+      - {fileID: 8300000, guid: da6ee86219a708b49b80151088c669f6, type: 3}
+      - {fileID: 8300000, guid: dc69fd4af506c96449d789ad6075c364, type: 3}
+      - {fileID: 8300000, guid: 0efa4e0c1033a5845a4115749959abd2, type: 3}
+      - {fileID: 8300000, guid: 871f8f0147685994897758239ff39825, type: 3}
+      - {fileID: 8300000, guid: 2064db979db40b5439af8067074c065c, type: 3}
+      - {fileID: 8300000, guid: 87e8171b123df794c8f7d312761dee5f, type: 3}
+      - {fileID: 8300000, guid: a2a8927bef2513e48ba8fa5c6b984d78, type: 3}
+      - {fileID: 8300000, guid: 3cd771f156a956146805d6086e8549f7, type: 3}
+      - {fileID: 8300000, guid: b0d95ea88cb5014408872576aca325f0, type: 3}

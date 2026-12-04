@@ -240,7 +240,7 @@ MonoBehaviour:
   description: {fileID: 3965311268370046156, guid: 17cb17a81ff095f41b4360eac41add65, type: 3}
   interactionCursor: {fileID: 2800000, guid: 06d77cf1ec287d44da21c06cda063f08, type: 3}
   cursorHotspot: {x: 0, y: 0}
-  soundType: 3
+  soundType: 1
   itemPrefab: {fileID: 0}
   inventoryIcon: {fileID: 21300000, guid: c08ff4e4580a88c47a39627505d80e08, type: 3}
   ingredientA: {fileID: 0}

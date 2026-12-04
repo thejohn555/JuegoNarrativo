@@ -63,9 +63,18 @@ public class AudioManager : Singleton<AudioManager>
         else
         {
             int value = audioDB.BankList[args.audioBank].Value;
-            args.audioSource.clip = audioDB.BankList[args.audioBank].List[value][0]; 
+            args.audioSource.clip = audioDB.BankList[args.audioBank].List[value][args.bankIndex]; 
         }
-        args.audioSource.Play();
+        if(args.playOneShot)
+        {
+            args.audioSource.PlayOneShot(args.audioSource.clip);
+        }
+        else
+        {
+            args.audioSource.Play();
+            Debug.Log($"{args.audioSource.clip} played");
+        }
+        
     }
 
 
@@ -92,8 +101,8 @@ public class AudioManager : Singleton<AudioManager>
     {
         do
         {
-            Debug.Log("playing");
-            audioDB.EventList[args.eventID].Play(args.audioSource, StartCoroutine);
+            int value = audioDB.BankList[audioDB.EventList[args.eventID].BankType].Value;
+            audioDB.EventList[args.eventID].Play(args.audioSource, StartCoroutine, audioDB.BankList[audioDB.EventList[args.eventID].BankType].List[value].Count);
             yield return new WaitForSeconds(args.audioSource.clip.length + 3);
         }
         while (audioDB.EventList[args.eventID].loop);

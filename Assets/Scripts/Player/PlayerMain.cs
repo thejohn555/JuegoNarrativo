@@ -26,6 +26,7 @@ namespace Player
             Cam = Camera.main;
             MovementSystem = GetComponent<PlayerMovementSystem>();
             animator = GetComponentInChildren<Animator>();
+            audioSource = GetComponent<AudioSource>();
         }
 
         private void Start()

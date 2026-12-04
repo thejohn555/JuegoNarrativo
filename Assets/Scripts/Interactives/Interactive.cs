@@ -59,7 +59,8 @@ namespace Interactives
             {
                 if(soundType >= 0)
                 {
-                    //main.EventBus.Publish<OnSFXPlay>(new OnSFXPlay(Audio.Enums.AudioBankID.NULL,main.audioSource));
+                    main.EventBus.Publish<OnAudioVarChange>(new OnAudioVarChange(Audio.Enums.AudioBankID.ItemBank, soundType));
+                    main.EventBus.Publish<OnSFXPlay>(new OnSFXPlay(Audio.Enums.AudioBankID.ItemBank,main.audioSource,0));
                 }
                 
             }
