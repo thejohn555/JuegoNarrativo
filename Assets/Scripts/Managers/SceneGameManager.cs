@@ -15,6 +15,7 @@ namespace Managers
         public int SavedOrientation{get; private set;}
         [SerializeField] EventBusSO eventBus;
         [SerializeField] NPC Kidnapper;
+        [SerializeField] private string sceneToLoadName;
         public void SwapScene(Door door)
         {
             if (door == null)
@@ -29,7 +30,8 @@ namespace Managers
             string destinationSceneName = door.gameObject.scene.name;
             if (destinationSceneName != SceneManager.GetActiveScene().name)
             {
-                SceneManager.LoadScene(destinationSceneName);
+                //SceneManager.LoadScene(destinationSceneName);
+                UIManager.Instance.LoadScene(destinationSceneName);
                 return;
             }
 
@@ -45,9 +47,10 @@ namespace Managers
                 player.transform.eulerAngles += new Vector3(0f, 0f, 180f);
         }
 
-        public void SwapScene(int Index)
+        public void SwapScene()
         {
-            SceneManager.LoadScene(Index);
+            //SceneManager.LoadScene(Index);
+            UIManager.Instance.LoadScene(sceneToLoadName);
         }
 
         private void OnEnable()
@@ -73,7 +76,7 @@ namespace Managers
             if (Kidnapper != null && Kidnapper.currentStateId == "KidnapperGiveAle")
             {
                 Debug.Log("Cambio de escena");
-                SwapScene(1);
+                SwapScene();
             }
                 
         }
