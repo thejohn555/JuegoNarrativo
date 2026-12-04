@@ -200,9 +200,9 @@ MonoBehaviour:
         m_LocalSubgraphs: []
         m_LastKnownBounds:
           serializedVersion: 2
-          x: -374.4
-          y: -206.4
-          width: 3405.5999
+          x: -374
+          y: -206
+          width: 3405
           height: 2268
         m_GraphElementMetaData:
         - m_Guid:
@@ -1110,7 +1110,7 @@ MonoBehaviour:
     - rid: 5383461031663108196
       type: {class: 'Constant`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.GraphToolkit.Editor, asm: UnityEditor.GraphToolkitModule}
       data:
-        m_Value: {fileID: 430385769135049981, guid: 49f2d18cb7276634daf2065912143d9f, type: 3}
+        m_Value: {fileID: 7352023954448360268, guid: 0545e8581c35b384bbf3a3febd86832a, type: 3}
     - rid: 5383461031663108197
       type: {class: OnInteract_Npc_TabernaGood_Bartender, ns: Blueprints_arquitectura_Dani_.Editor.Blueprints_arquitectura_Dani_.Editor.Nodes.Generated, asm: Edito.Blueprints}
       data: 
