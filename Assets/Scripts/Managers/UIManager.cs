@@ -1,21 +1,24 @@
-using Assets.Scripts.EventBuses.Events;
-using EventBuses;
 using System.Collections;
 using System.Linq;
-using Unity.VectorGraphics;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
 public class UIManager : Singleton<UIManager>
 {
     [SerializeField] private CanvasGroup transitionCanvasGroup;
-    [SerializeField] private float transitionDuration = 3f;
-    [SerializeField] private EventBusSO eventBus;
+    [SerializeField] private float transitionDuration = 2.5f;
+    [SerializeField] private Texture2D defaultCursorTexture;
 
     [Header("Configuración de Escenas")]
     [SerializeField] private string[] levelScenesToFade;
 
     // 1. SUSCRIPCIÓN AL EVENTO (Crucial para que OnSceneLoaded funcione)
+
+    public override void Awake()
+    {
+        base.Awake();
+        ResetDefaultCursor();
+    }
     private void OnEnable()
     {
         SceneManager.sceneLoaded += OnSceneLoaded;
@@ -32,8 +35,14 @@ public class UIManager : Singleton<UIManager>
         transitionCanvasGroup.blocksRaycasts = false;
     }
 
+    public void ResetDefaultCursor()
+    {
+        if (defaultCursorTexture) Cursor.SetCursor(defaultCursorTexture, new Vector2(58f, 12f), CursorMode.ForceSoftware);
+    }
+
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
+        ResetDefaultCursor();
         if (levelScenesToFade.Contains(scene.name))
         {
             StartCoroutine(FadeInRoutine());
@@ -43,7 +52,6 @@ public class UIManager : Singleton<UIManager>
             transitionCanvasGroup.alpha = 0f;
             transitionCanvasGroup.blocksRaycasts = false;
         }
-        
     }
 
     public void LoadScene(string sceneName)
@@ -57,18 +65,17 @@ public class UIManager : Singleton<UIManager>
         yield return StartCoroutine(Fade(1f));
 
         SceneManager.LoadSceneAsync(sceneName);
-        
     }
 
     public IEnumerator FadeInRoutine()
     {
         transitionCanvasGroup.alpha = 1f;
-        yield return StartCoroutine(Fade(0f));
+        yield return StartCoroutine(Fade(0f, transitionDuration));
 
         transitionCanvasGroup.blocksRaycasts = false;
     }
 
-    public IEnumerator Fade(float targetAlpha)
+    public IEnumerator Fade(float targetAlpha, float transitionDuration = 1.5f)
     {
         float startAlpha = transitionCanvasGroup.alpha;
         float time = 0f;

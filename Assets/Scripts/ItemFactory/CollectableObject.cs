@@ -26,7 +26,7 @@ namespace Interactives
         public override void Interact(GameObject interactor)
         {
             Debug.Log("Se ha interactuado con el objeto");
-            Cursor.SetCursor(null, Vector2.zero, CursorMode.Auto);
+            UIManager.Instance.ResetDefaultCursor();
             
             if (InventoryManager.Instance == null)
             {
