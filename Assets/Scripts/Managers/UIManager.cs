@@ -54,7 +54,7 @@ public class UIManager : Singleton<UIManager>
         SceneManager.LoadSceneAsync(sceneName);
     }
 
-    private IEnumerator FadeInRoutine()
+    public IEnumerator FadeInRoutine()
     {
         transitionCanvasGroup.alpha = 1f;
         yield return StartCoroutine(Fade(0f));
@@ -62,7 +62,7 @@ public class UIManager : Singleton<UIManager>
         transitionCanvasGroup.blocksRaycasts = false;
     }
 
-    private IEnumerator Fade(float targetAlpha)
+    public IEnumerator Fade(float targetAlpha)
     {
         float startAlpha = transitionCanvasGroup.alpha;
         float time = 0f;

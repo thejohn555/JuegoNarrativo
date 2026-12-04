@@ -6,10 +6,10 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/MainMenu.unity
+    path: Assets/Scenes/Game/MainMenu.unity
     guid: 58df01c350591ef49a8bc3da2817e428
   - enabled: 1
-    path: Assets/Scenes/SecuenceIntroTaberna.unity
+    path: Assets/Scenes/Game/SecuenceIntroTaberna.unity
     guid: e63d35f3760e52248a84556bf063181c
   - enabled: 1
     path: Assets/Scenes/Game/TabernaGood.unity

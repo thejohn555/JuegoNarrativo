@@ -1,37 +1,50 @@
 ﻿using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 namespace HardCodeadaDeManual
 {
     public class Secuencia:MonoBehaviour
     {
-        [SerializeField] private GameObject firstCanvas;
-        [SerializeField] private GameObject secondCanvas;
-
-        [SerializeField] private float firstWaitTime = 3f;
-        [SerializeField] private float secondWaitTime = 3f;
-
+        [SerializeField] private Image[] pages;
         [SerializeField] private string nextLevel;
+
+        private Image currentPage;
+        private int currentPageIdx;
 
         private void Start()
         {
-            firstCanvas.SetActive(false);
-            secondCanvas.SetActive(false);
+            foreach (Image page in pages)
+            {
+                page.enabled = false;
+            }
 
-            StartCoroutine(PlaySequence());
+            currentPageIdx = 0;
+            currentPage = pages[currentPageIdx];
+            currentPage.enabled = true;
         }
 
-        private IEnumerator PlaySequence()
+        public void NextPage()
         {
-            firstCanvas.SetActive(true);
-            yield return new WaitForSeconds(firstWaitTime);
+            if (currentPage == pages[pages.Length - 1])
+            {
+                UIManager.Instance.LoadScene(nextLevel);
+            }
+            else
+            {
+                StartCoroutine(TransitionToNextPage());
+            }
+        }
 
-            firstCanvas.SetActive(false);
-            secondCanvas.SetActive(true);
-            yield return new WaitForSeconds(secondWaitTime);
-
-            SceneManager.LoadScene(nextLevel);
+        private IEnumerator TransitionToNextPage()
+        {
+            yield return UIManager.Instance.Fade(1f);
+            currentPageIdx++;
+            currentPage.enabled = false;
+            currentPage = pages[currentPageIdx];
+            currentPage.enabled = true;
+            yield return UIManager.Instance.Fade(0f);
         }
     }
 }
