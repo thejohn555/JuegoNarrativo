@@ -4098,6 +4098,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 942781518078471276, guid: 974aa5ef67533b7418d5d8eb7a61ccd5, type: 3}
+      propertyPath: MaxDistance
+      value: 25.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 5810679695372748177, guid: 974aa5ef67533b7418d5d8eb7a61ccd5, type: 3}
+      propertyPath: maxCutoff
+      value: 2500
+      objectReference: {fileID: 0}
+    - target: {fileID: 5810679695372748177, guid: 974aa5ef67533b7418d5d8eb7a61ccd5, type: 3}
+      propertyPath: minVolume
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 5810679695372748177, guid: 974aa5ef67533b7418d5d8eb7a61ccd5, type: 3}
+      propertyPath: maxDistance
+      value: 25
+      objectReference: {fileID: 0}
     - target: {fileID: 5810679695372748177, guid: 974aa5ef67533b7418d5d8eb7a61ccd5, type: 3}
       propertyPath: targetTransform
       value: 
@@ -4431,8 +4447,20 @@ PrefabInstance:
       value: AudioManager
       objectReference: {fileID: 0}
     - target: {fileID: 4847175830403237254, guid: 1210e59dbabb0764190892e599d6a19f, type: 3}
+      propertyPath: Loop
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4847175830403237254, guid: 1210e59dbabb0764190892e599d6a19f, type: 3}
       propertyPath: Pan2D
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4847175830403237254, guid: 1210e59dbabb0764190892e599d6a19f, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: e63f117561c997f40a74546b7ad2fb3f, type: 3}
+    - target: {fileID: 4847175830403237254, guid: 1210e59dbabb0764190892e599d6a19f, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4867800382123960275, guid: 1210e59dbabb0764190892e599d6a19f, type: 3}
       propertyPath: m_LocalPosition.x
@@ -4474,11 +4502,51 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5703281617821652148, guid: 1210e59dbabb0764190892e599d6a19f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.77
+      objectReference: {fileID: 0}
+    - target: {fileID: 6386258158319842924, guid: 1210e59dbabb0764190892e599d6a19f, type: 3}
+      propertyPath: audioMixer
+      value: 
+      objectReference: {fileID: 24100000, guid: 9c51c8e119d73ea4dae4587e45e104a8, type: 2}
+    - target: {fileID: 6386258158319842924, guid: 1210e59dbabb0764190892e599d6a19f, type: 3}
+      propertyPath: snapshots.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6386258158319842924, guid: 1210e59dbabb0764190892e599d6a19f, type: 3}
+      propertyPath: 'snapshots.Array.data[0]'
+      value: 
+      objectReference: {fileID: 1938140746289608302, guid: 9c51c8e119d73ea4dae4587e45e104a8, type: 2}
+    - target: {fileID: 6386258158319842924, guid: 1210e59dbabb0764190892e599d6a19f, type: 3}
+      propertyPath: 'snapshots.Array.data[1]'
+      value: 
+      objectReference: {fileID: 24500006, guid: 9c51c8e119d73ea4dae4587e45e104a8, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2777657953124482764, guid: 1210e59dbabb0764190892e599d6a19f, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6603827787314052091}
   m_SourcePrefab: {fileID: 100100000, guid: 1210e59dbabb0764190892e599d6a19f, type: 3}
+--- !u!1 &6603827787314052090 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2777657953124482764, guid: 1210e59dbabb0764190892e599d6a19f, type: 3}
+  m_PrefabInstance: {fileID: 6603827787314052089}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &6603827787314052091
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6603827787314052090}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93d7d6bf8ebc8134e9a05c9031833fb1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Assets.Scripts.Audio.PlayMusic
 --- !u!1001 &6691246503484209184
 PrefabInstance:
   m_ObjectHideFlags: 0

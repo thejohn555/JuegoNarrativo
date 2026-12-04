@@ -6,6 +6,7 @@ using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
 using UnityEngine.Serialization;
+using Player;
 
 namespace Interactives
 {
@@ -21,6 +22,7 @@ namespace Interactives
         [SerializeField] private Vector2 cursorHotspot = Vector2.zero;
         protected Outliner outline;
         public bool IsInteractable { get; private set; } = true;
+        public int soundType = -1;
 
         protected virtual void OnEnable()
         {
@@ -52,6 +54,14 @@ namespace Interactives
         {
             if (!IsInteractable) return;
             Interact(interactor);
+            if (interactor.gameObject.TryGetComponent<PlayerMain>(out PlayerMain main))
+            {
+                if(soundType >= 0)
+                {
+                    main.EventBus.Publish<OnAudioVarChange>(new OnAudioVarChange(Audio.Enums.AudioBankID.NULL,soundType));
+                }
+                
+            }
         }
 
         public void ShowDescription(GameObject interactor)

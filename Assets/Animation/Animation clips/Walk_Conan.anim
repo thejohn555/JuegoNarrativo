@@ -63,34 +63,8 @@ AnimationClip:
     m_Center: {x: 0, y: 0, z: 0}
     m_Extent: {x: 0, y: 0, z: 0}
   m_ClipBindingConstant:
-    genericBindings:
-    - serializedVersion: 2
-      path: 0
-      attribute: 0
-      script: {fileID: 0}
-      typeID: 212
-      customType: 23
-      isPPtrCurve: 1
-      isIntCurve: 0
-      isSerializeReferenceCurve: 0
-      metaData: 0
-    pptrCurveMapping:
-    - {fileID: 3810087438869836643, guid: 9f824ba77aa30d448aa519f3814ee1c1, type: 3}
-    - {fileID: -1108084255620275876, guid: 9f824ba77aa30d448aa519f3814ee1c1, type: 3}
-    - {fileID: 666242676994784569, guid: 9f824ba77aa30d448aa519f3814ee1c1, type: 3}
-    - {fileID: 5886812107904257713, guid: 9f824ba77aa30d448aa519f3814ee1c1, type: 3}
-    - {fileID: 2128869749967366563, guid: 9f824ba77aa30d448aa519f3814ee1c1, type: 3}
-    - {fileID: -7732983049785092449, guid: 9f824ba77aa30d448aa519f3814ee1c1, type: 3}
-    - {fileID: -5008234404638420196, guid: 9f824ba77aa30d448aa519f3814ee1c1, type: 3}
-    - {fileID: 4675292101020294525, guid: 9f824ba77aa30d448aa519f3814ee1c1, type: 3}
-    - {fileID: 806597694263884848, guid: 9f824ba77aa30d448aa519f3814ee1c1, type: 3}
-    - {fileID: 3940444493642628243, guid: 9f824ba77aa30d448aa519f3814ee1c1, type: 3}
-    - {fileID: 7914647997407946449, guid: 9f824ba77aa30d448aa519f3814ee1c1, type: 3}
-    - {fileID: 7818127677229108715, guid: 9f824ba77aa30d448aa519f3814ee1c1, type: 3}
-    - {fileID: 5394786224369828439, guid: 9f824ba77aa30d448aa519f3814ee1c1, type: 3}
-    - {fileID: -3055390268244413631, guid: 9f824ba77aa30d448aa519f3814ee1c1, type: 3}
-    - {fileID: -4880601167686890377, guid: 9f824ba77aa30d448aa519f3814ee1c1, type: 3}
-    - {fileID: 3044260345019389025, guid: 9f824ba77aa30d448aa519f3814ee1c1, type: 3}
+    genericBindings: []
+    pptrCurveMapping: []
   m_AnimationClipSettings:
     serializedVersion: 2
     m_AdditiveReferencePoseClip: {fileID: 0}
@@ -115,4 +89,60 @@ AnimationClip:
   m_EulerEditorCurves: []
   m_HasGenericRootTransform: 0
   m_HasMotionFloatCurves: 0
-  m_Events: []
+  m_Events:
+  - time: 0
+    functionName: 
+    data: 
+    objectReferenceParameter: {fileID: 0}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0
+  - time: 0.18333334
+    functionName: 
+    data: 
+    objectReferenceParameter: {fileID: 0}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0
+  - time: 0.36666667
+    functionName: 
+    data: 
+    objectReferenceParameter: {fileID: 0}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0
+  - time: 0.53333336
+    functionName: 
+    data: 
+    objectReferenceParameter: {fileID: 0}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0
+  - time: 0.71666664
+    functionName: 
+    data: 
+    objectReferenceParameter: {fileID: 0}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0
+  - time: 0.8833333
+    functionName: 
+    data: 
+    objectReferenceParameter: {fileID: 0}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0
+  - time: 1.0666667
+    functionName: 
+    data: 
+    objectReferenceParameter: {fileID: 0}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0
+  - time: 1.25
+    functionName: 
+    data: 
+    objectReferenceParameter: {fileID: 0}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0

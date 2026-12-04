@@ -12,6 +12,7 @@ namespace Assets.Scripts.Audio
         [SerializeField] private EventBusSO eventBus;
         [SerializeField] private AudioEventsID id;
         [SerializeField] private float delay;
+        
 
 
         public void Start()
@@ -22,7 +23,7 @@ namespace Assets.Scripts.Audio
         private IEnumerator PlayEvent()
         {
             yield return new WaitForSeconds(delay);
-            eventBus.Publish<OnSFXPlay>(new OnSFXPlay(id, GetComponent<AudioSource>()));
+            eventBus.Publish<OnAudioEventPlay>(new OnAudioEventPlay(id, GetComponent<AudioSource>()));
         }
     }
 }

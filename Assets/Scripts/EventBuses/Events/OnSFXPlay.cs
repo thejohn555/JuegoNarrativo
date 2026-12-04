@@ -7,7 +7,7 @@ namespace Assets.Scripts.EventBuses
 {
     public struct OnSFXPlay : IEvent
     {
-        public AudioEventsID audioEvent;
+        public AudioBankID audioBank;
         public SFXID sfxClip;
         public AudioSource audioSource;
         public AudioClip audioClip;
@@ -16,14 +16,14 @@ namespace Assets.Scripts.EventBuses
         public OnSFXPlay(SFXID audio, AudioSource audioSource)
         {
             this.sfxClip = audio;
-            audioEvent = AudioEventsID.NULL;
+            audioBank = AudioBankID.NULL;
             this.audioSource = audioSource;
-            audioClip = null;
+            audioClip = null; 
         }
 
-        public OnSFXPlay(AudioEventsID audioEvent, AudioSource audioSource)
+        public OnSFXPlay(AudioBankID audioEvent, AudioSource audioSource)
         {
-            this.audioEvent = audioEvent;
+            this.audioBank = audioEvent;
             sfxClip = SFXID.NULL;
             this.audioSource = audioSource;
             audioClip = null;
@@ -33,7 +33,7 @@ namespace Assets.Scripts.EventBuses
             this.audioClip = audioClip;
             this.audioSource = audioSource;
             sfxClip = SFXID.NULL;
-            audioEvent = AudioEventsID.NULL;
+            audioBank = AudioBankID.NULL;
         }
     }
 }

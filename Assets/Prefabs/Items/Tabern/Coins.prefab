@@ -68,6 +68,7 @@ MonoBehaviour:
   description: {fileID: 3965311268370046156, guid: 451a1572255cfc042ba7a4a0d42cfaf0, type: 3}
   interactionCursor: {fileID: 2800000, guid: 06d77cf1ec287d44da21c06cda063f08, type: 3}
   cursorHotspot: {x: 0, y: 0}
+  soundType: 0
   itemPrefab: {fileID: 430385769135049981}
   inventoryIcon: {fileID: 0}
   ingredientA: {fileID: 0}

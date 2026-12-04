@@ -1,16 +1,20 @@
+using Assets.Scripts.Audio;
 using Assets.Scripts.EventBuses;
 using Assets.Scripts.EventBuses.Events;
 using Audio.Enums;
 using EventBuses;
 using System.Collections;
-using System.Collections.Generic;
+using System.ComponentModel.Design;
 using UnityEngine;
+using UnityEngine.Audio;
+
 
 public class AudioManager : Singleton<AudioManager>
 {
     [SerializeField] private EventBusSO eventBus;
     [SerializeField] private AudioDB audioDB;
-
+    [SerializeField] private AudioMixerSnapshot[] snapshots;
+    [SerializeField] private AudioMixer audioMixer;
     //source
     private AudioSource MusicSource;
 
@@ -24,8 +28,12 @@ public class AudioManager : Singleton<AudioManager>
 
     private void OnEnable()
     {
+        audioDB.Initialize();
         eventBus.Subscribe<OnMusicPlay>(PlayMusic);
         eventBus.Subscribe<OnSFXPlay>(PlaySFX);
+        eventBus.Subscribe<OnAudioEventPlay>(PlayEvent);
+        eventBus.Subscribe<OnSnapshotChange>(ChangeSnapshot);
+        eventBus.Subscribe<OnAudioVarChange>(ChangeAudioBankValue);
     }
 
     private void PlayMusic(OnMusicPlay args)
@@ -43,14 +51,63 @@ public class AudioManager : Singleton<AudioManager>
 
     private void PlaySFX(OnSFXPlay args)
     {
-        if (args.audioEvent == AudioEventsID.NULL)
+        if (args.audioBank == AudioBankID.NULL && args.sfxClip != SFXID.NULL)
         {
-            args.audioSource.PlayOneShot(audioDB.SfxList[args.sfxClip]);
+            args.audioSource.clip = audioDB.SfxList[args.sfxClip];
+            
+        }
+        else if(args.audioBank == AudioBankID.NULL && args.sfxClip == SFXID.NULL)
+        {
+            args.audioSource.clip = args.audioClip;
         }
         else
         {
-            audioDB.EventList[args.audioEvent].Play(args.audioSource, audioDB, StartCoroutine);
+            int value = audioDB.BankList[args.audioBank].Value;
+            args.audioSource.clip = audioDB.BankList[args.audioBank].List[value][0]; 
         }
+        args.audioSource.Play();
+    }
+
+
+    private IEnumerator Fader(float time, AudioSource audioSource)
+    {
+        float clipTime = 0;
+        while(clipTime <= audioSource.clip.length)
+        {
+            clipTime++;
+            if(clipTime <= audioSource.clip.length - time)
+            {
+                Mathf.Lerp(1, 0, clipTime / audioSource.clip.length);
+            }
+
+            yield return null;
+        }
+    }
+    private void PlayEvent(OnAudioEventPlay args)
+    {
+        StartCoroutine(Loop(args));
+    }
+
+    private IEnumerator Loop(OnAudioEventPlay args)
+    {
+        do
+        {
+            Debug.Log("playing");
+            audioDB.EventList[args.eventID].Play(args.audioSource, StartCoroutine);
+            yield return new WaitForSeconds(args.audioSource.clip.length + 3);
+        }
+        while (audioDB.EventList[args.eventID].loop);
+        
+    }
+
+    private void ChangeSnapshot(OnSnapshotChange args)
+    {
+        audioMixer.TransitionToSnapshots(snapshots, args.values, args.time);
+    }
+
+    private void ChangeAudioBankValue(OnAudioVarChange args)
+    {
+        audioDB.BankList[args.id].Value = args.value;
     }
 
     public AudioDB GetDatabase()
@@ -58,14 +115,12 @@ public class AudioManager : Singleton<AudioManager>
         return audioDB;
     }
 
-    private IEnumerator iddd()
-    {
-        yield return null;
-    }
-
     private void OnDisable()
     {
         eventBus.UnSubscribe<OnMusicPlay>(PlayMusic);
         eventBus.UnSubscribe<OnSFXPlay>(PlaySFX);
+        eventBus.UnSubscribe<OnAudioEventPlay>(PlayEvent);
+        eventBus.UnSubscribe<OnSnapshotChange>(ChangeSnapshot);
+        eventBus.UnSubscribe<OnAudioVarChange>(ChangeAudioBankValue);
     }
 }
