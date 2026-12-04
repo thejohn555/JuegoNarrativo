@@ -9,7 +9,6 @@ using UnityEngine.UI;
 
 public class DialogueUI : FloatingTextUI
 {
-    [SerializeField] private EventBusSO EventBus;
     [SerializeField] private Button choiceButtonPrefab;
     [SerializeField] private GameObject choiceContainer;
     [SerializeField] private Transform buttonContainer;

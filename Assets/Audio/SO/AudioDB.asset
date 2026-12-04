@@ -12,19 +12,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 898ab98f6e86fc54aa3d6b02ee04d609, type: 3}
   m_Name: AudioDB
   m_EditorClassIdentifier: Assembly-CSharp::Assets.Scripts.Audio.AudioDB
-  sfxList:
-  - key: 3
-    value: {fileID: 8300000, guid: 6fc8e0c13f103674a946c958e9796a1a, type: 3}
-  - key: 4
-    value: {fileID: 8300000, guid: bd6dce3cb79949a46a322d2cad42a87c, type: 3}
+  sfxList: []
   musicList:
   - key: 1
     value: {fileID: 8300000, guid: e63f117561c997f40a74546b7ad2fb3f, type: 3}
+  - key: 2
+    value: {fileID: 8300000, guid: e873e882361a357478fa11ee091722ee, type: 3}
   eventList:
   - key: 1
     value: {fileID: 11400000, guid: 08ef1e8e192a182479ba3cb81759b580, type: 2}
   - key: 2
     value: {fileID: 11400000, guid: 43c6c7b5758c3b242b250a0feb849e6a, type: 2}
+  - key: 3
+    value: {fileID: 11400000, guid: 0db856d5246426d4d9994acbaaaf164f, type: 2}
   audioBanks:
   - key: 2
     value:

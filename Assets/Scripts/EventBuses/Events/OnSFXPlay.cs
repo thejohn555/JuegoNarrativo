@@ -34,6 +34,7 @@ namespace Assets.Scripts.EventBuses
             this.playOneShot = playOneShot;
             this.bankIndex = bankIndex;
         }
+
         public OnSFXPlay(AudioClip audioClip, AudioSource audioSource, bool playOneShot = false, int bankIndex = 0)
         {
             this.audioClip = audioClip;

@@ -31,7 +31,7 @@ public class AudioEvent : ScriptableObject
        //eventBus.Subscribe<OnAudioVarChange<AudioEnums>>();
     }
 
-    public void Play(AudioSource audioSource, Func<IEnumerator, Coroutine> coroutineMethod,int sfxCountBank)
+    public void Play(AudioSource audioSource, Func<IEnumerator, Coroutine> coroutineMethod,int sfxCountBank = 0)
     {
             switch (usingAudioBank)
             {
