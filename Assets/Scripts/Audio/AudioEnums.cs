@@ -36,14 +36,16 @@ namespace Audio.Enums
     public enum MusicID
     {
         NULL,
-        Tabern
+        Tabern,
+        MainMenu
     }
 
     public enum AudioEventsID
     {
         NULL,
         TabernAmbienceEvent,
-        Footsteps
+        Footsteps,
+        Dialogue
     }
 
     public enum AudioBankID

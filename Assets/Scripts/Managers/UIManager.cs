@@ -1,5 +1,8 @@
+using Assets.Scripts.EventBuses.Events;
+using EventBuses;
 using System.Collections;
 using System.Linq;
+using Unity.VectorGraphics;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -7,6 +10,7 @@ public class UIManager : Singleton<UIManager>
 {
     [SerializeField] private CanvasGroup transitionCanvasGroup;
     [SerializeField] private float transitionDuration = 3f;
+    [SerializeField] private EventBusSO eventBus;
 
     [Header("Configuración de Escenas")]
     [SerializeField] private string[] levelScenesToFade;
@@ -39,6 +43,7 @@ public class UIManager : Singleton<UIManager>
             transitionCanvasGroup.alpha = 0f;
             transitionCanvasGroup.blocksRaycasts = false;
         }
+        
     }
 
     public void LoadScene(string sceneName)
@@ -52,6 +57,7 @@ public class UIManager : Singleton<UIManager>
         yield return StartCoroutine(Fade(1f));
 
         SceneManager.LoadSceneAsync(sceneName);
+        
     }
 
     public IEnumerator FadeInRoutine()

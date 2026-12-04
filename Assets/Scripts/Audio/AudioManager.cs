@@ -29,6 +29,7 @@ public class AudioManager : Singleton<AudioManager>
     private void OnEnable()
     {
         audioDB.Initialize();
+        PlayMusic(new OnMusicPlay(MusicID.MainMenu));
         eventBus.Subscribe<OnMusicPlay>(PlayMusic);
         eventBus.Subscribe<OnSFXPlay>(PlaySFX);
         eventBus.Subscribe<OnAudioEventPlay>(PlayEvent);
@@ -38,15 +39,9 @@ public class AudioManager : Singleton<AudioManager>
 
     private void PlayMusic(OnMusicPlay args)
     {
-        if (args.audioEvent == AudioEventsID.NULL)
-        {
-            //audioSource.clip = audioDB.MusicList[args.musicClip];
-            //audioSource.Play();
-        }
-        else
-        {
-            //args.audioEvent.Play();
-        }
+        MusicSource.clip = audioDB.MusicList[args.musicClip];
+        MusicSource.Play();
+        StartCoroutine(Fader(3,MusicSource));
     }
 
     private void PlaySFX(OnSFXPlay args)
@@ -86,7 +81,7 @@ public class AudioManager : Singleton<AudioManager>
             clipTime++;
             if(clipTime <= audioSource.clip.length - time)
             {
-                Mathf.Lerp(1, 0, clipTime / audioSource.clip.length);
+                audioSource.volume = Mathf.Lerp(0, 1, clipTime / audioSource.clip.length);
             }
 
             yield return null;
@@ -101,8 +96,14 @@ public class AudioManager : Singleton<AudioManager>
     {
         do
         {
-            int value = audioDB.BankList[audioDB.EventList[args.eventID].BankType].Value;
-            audioDB.EventList[args.eventID].Play(args.audioSource, StartCoroutine, audioDB.BankList[audioDB.EventList[args.eventID].BankType].List[value].Count);
+            int value = 0;
+            if (audioDB.EventList[args.eventID].BankType != null&& audioDB.EventList[args.eventID].BankType != AudioBankID.NULL)
+            {
+               value  = audioDB.BankList[audioDB.EventList[args.eventID].BankType].Value;
+                audioDB.EventList[args.eventID].Play(args.audioSource, StartCoroutine, audioDB.BankList[audioDB.EventList[args.eventID].BankType].List[value].Count);
+            }
+            audioDB.EventList[args.eventID].Play(args.audioSource, StartCoroutine);
+
             yield return new WaitForSeconds(args.audioSource.clip.length + 3);
         }
         while (audioDB.EventList[args.eventID].loop);
