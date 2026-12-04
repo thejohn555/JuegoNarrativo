@@ -189,7 +189,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Outliner
   outlineColor: {r: 1, g: 1, b: 1, a: 1}
   interactionOutlineColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
-  outlineSprite: {fileID: 21300000, guid: 93864045c6dd830469ac954127ec4dce, type: 3}
+  outlineSprite: {fileID: 21300000, guid: 43d06f913a1d87e42aa86e4263250588, type: 3}
 --- !u!114 &1417669403614795217
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -209,7 +209,7 @@ MonoBehaviour:
   interactionCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
   itemPrefab: {fileID: 0}
-  inventoryIcon: {fileID: 21300000, guid: 3f3b1900b703e4d41a075c9e13d61cd9, type: 3}
+  inventoryIcon: {fileID: 21300000, guid: 8b78b3af475f94e4b991216e8de5b26d, type: 3}
   ingredientA: {fileID: 0}
   ingredientB: {fileID: 0}
   itemIcon: {fileID: 0}

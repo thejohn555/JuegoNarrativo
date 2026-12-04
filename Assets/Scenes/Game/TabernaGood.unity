@@ -1388,6 +1388,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1663340367631413867, guid: 6b3fb1c12978eeb43bfa9c093286b2d3, type: 3}
+      propertyPath: outlineColor.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1663340367631413867, guid: 6b3fb1c12978eeb43bfa9c093286b2d3, type: 3}
+      propertyPath: outlineColor.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1663340367631413867, guid: 6b3fb1c12978eeb43bfa9c093286b2d3, type: 3}
+      propertyPath: outlineColor.r
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2648072650128671512, guid: 6b3fb1c12978eeb43bfa9c093286b2d3, type: 3}
       propertyPath: m_LocalPosition.x
       value: -10.86
@@ -3940,7 +3952,7 @@ PrefabInstance:
     - target: {fileID: 1417669403614795217, guid: 0545e8581c35b384bbf3a3febd86832a, type: 3}
       propertyPath: inventoryIcon
       value: 
-      objectReference: {fileID: 21300000, guid: 3f3b1900b703e4d41a075c9e13d61cd9, type: 3}
+      objectReference: {fileID: 21300000, guid: 8b78b3af475f94e4b991216e8de5b26d, type: 3}
     - target: {fileID: 3368843785430161244, guid: 0545e8581c35b384bbf3a3febd86832a, type: 3}
       propertyPath: m_LocalPosition.x
       value: 9.82
@@ -3981,6 +3993,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3860377938743132277, guid: 0545e8581c35b384bbf3a3febd86832a, type: 3}
+      propertyPath: outlineSprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 43d06f913a1d87e42aa86e4263250588, type: 3}
     - target: {fileID: 6946167023038706374, guid: 0545e8581c35b384bbf3a3febd86832a, type: 3}
       propertyPath: m_SortingOrder
       value: 5
@@ -5011,6 +5027,7 @@ SceneRoots:
   - {fileID: 6691246503484209184}
   - {fileID: 1396883429}
   - {fileID: 3268818717196568556}
+  - {fileID: 3332422670909488005}
   - {fileID: 5255433769052555718}
   - {fileID: 1782213660}
   - {fileID: 900171658}
@@ -5035,4 +5052,3 @@ SceneRoots:
   - {fileID: 2071700030}
   - {fileID: 99481706}
   - {fileID: 2137967868}
-  - {fileID: 3332422670909488005}
