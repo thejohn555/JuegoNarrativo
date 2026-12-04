@@ -209,7 +209,7 @@ MonoBehaviour:
   interactionCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
   itemPrefab: {fileID: 0}
-  inventoryIcon: {fileID: 21300000, guid: 3f3b1900b703e4d41a075c9e13d61cd9, type: 3}
+  inventoryIcon: {fileID: 21300000, guid: 8b78b3af475f94e4b991216e8de5b26d, type: 3}
   ingredientA: {fileID: 0}
   ingredientB: {fileID: 0}
   itemIcon: {fileID: 0}
