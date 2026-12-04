@@ -333,8 +333,10 @@ namespace ItemFactory
             AddCollectableEffect(target);
 
             if (includeInNodeGraph)
+            {
                 DicitionaryFuntions.AddToDictionary(NodeTypes.ReferenceGo, target);
-        
+            }
+
             if (isCrafted)
             {
                 SerializedObject serializedCollectable = new SerializedObject(collectableObject);
