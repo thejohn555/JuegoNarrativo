@@ -268,8 +268,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::HardCodeadaDeManual.Secuencia
   firstCanvas: {fileID: 1542362410}
   secondCanvas: {fileID: 84131889}
-  firstWaitTime: 10
-  secondWaitTime: 10
+  firstWaitTime: 15
+  secondWaitTime: 9
   nextLevel: TabernaGood
 --- !u!1 &471094501
 GameObject:

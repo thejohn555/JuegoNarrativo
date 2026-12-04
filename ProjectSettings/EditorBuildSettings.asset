@@ -11,6 +11,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Game/Garden.unity
     guid: 4dd1f65bd286c904ba5347501190fdfc
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 58df01c350591ef49a8bc3da2817e428
+  - enabled: 1
+    path: Assets/Scenes/SecuenceIntroTaberna.unity
+    guid: e63d35f3760e52248a84556bf063181c
   m_configObjects:
     com.unity.input.settings: {fileID: 11400000, guid: 913591c6e4f09b64fb0e8a40889ed62a, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
