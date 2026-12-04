@@ -10,7 +10,7 @@ public abstract class FloatingTextUI : MonoBehaviour
     [SerializeField] protected GameObject panel;
     [SerializeField] protected TMP_Text speakerText;
     [SerializeField] protected TMP_Text bodyText;
-    [SerializeField] private EventBusSO eventBus;
+    [SerializeField] protected EventBusSO EventBus;
 
     [Header("Pausas de Puntuación")]
     [SerializeField] protected float shortPauseDuration = 0.15f;
@@ -83,7 +83,7 @@ public abstract class FloatingTextUI : MonoBehaviour
         int totalCharacters = bodyText.textInfo.characterCount;
         float baseDelay = lettersPerSecond > 0f ? 1f / lettersPerSecond : 0.02f;
 
-        eventBus.Publish<OnAudioEventPlay>(new OnAudioEventPlay(AudioEventsID.Dialogue,GetComponent<AudioSource>()));
+        EventBus.Publish<OnAudioEventPlay>(new OnAudioEventPlay(AudioEventsID.Dialogue,GetComponent<AudioSource>()));
         for (int i = 0; i <= totalCharacters; i++)
         {
             contador++;

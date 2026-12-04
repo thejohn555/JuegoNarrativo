@@ -1,5 +1,8 @@
+using Assets.Scripts.EventBuses.Events;
+using EventBuses;
 using System.Collections;
 using System.Linq;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -11,6 +14,7 @@ public class UIManager : Singleton<UIManager>
 
     [Header("Configuración de Escenas")]
     [SerializeField] private string[] levelScenesToFade;
+    [SerializeField] private EventBusSO eventBus;
 
     // 1. SUSCRIPCIÓN AL EVENTO (Crucial para que OnSceneLoaded funcione)
 
@@ -42,6 +46,12 @@ public class UIManager : Singleton<UIManager>
 
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
+        if (scene.name == "TabernaGood")
+        {
+            Debug.Log("changingMusic");
+            eventBus.Publish<OnMusicPlay>(new OnMusicPlay(Audio.Enums.MusicID.Tabern));
+        }
+           
         ResetDefaultCursor();
         if (levelScenesToFade.Contains(scene.name))
         {
