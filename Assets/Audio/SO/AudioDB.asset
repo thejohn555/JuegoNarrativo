@@ -17,8 +17,24 @@ MonoBehaviour:
     value: {fileID: 8300000, guid: 6fc8e0c13f103674a946c958e9796a1a, type: 3}
   - key: 4
     value: {fileID: 8300000, guid: bd6dce3cb79949a46a322d2cad42a87c, type: 3}
-  musicList: []
+  musicList:
+  - key: 1
+    value: {fileID: 8300000, guid: e63f117561c997f40a74546b7ad2fb3f, type: 3}
   eventList:
   - key: 1
     value: {fileID: 11400000, guid: 08ef1e8e192a182479ba3cb81759b580, type: 2}
-  audioBanks: []
+  audioBanks:
+  - key: 2
+    value:
+    - key: 0
+      value:
+      - {fileID: 8300000, guid: 21f87e444d1e7534cb039039b5c3b335, type: 3}
+    - key: 1
+      value:
+      - {fileID: 8300000, guid: 5d3ce0f55be6115428bd1307b01d080d, type: 3}
+    - key: 2
+      value:
+      - {fileID: 8300000, guid: 6e9b3c5b8df78a04599468d1499554e5, type: 3}
+    - key: 3
+      value:
+      - {fileID: 8300000, guid: 82f28c579d7986240960ec43b70b7cc2, type: 3}

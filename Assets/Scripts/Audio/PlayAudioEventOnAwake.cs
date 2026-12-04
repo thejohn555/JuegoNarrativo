@@ -1,21 +1,29 @@
 ﻿using Assets.Scripts.EventBuses;
-using EventBuses;
-using System;
-using System.Collections.Generic;
-using System.Text;
-using UnityEngine;
 using Audio.Enums;
+using EventBuses;
+using System.Collections;
+using UnityEngine;
 
-
-[RequireComponent(typeof(AudioSource))]
-public class PlayAudioEventOnAwake : MonoBehaviour
+namespace Assets.Scripts.Audio
 {
-    [SerializeField] private EventBusSO eventBus;
-    [SerializeField] private AudioEventsID id;
-
-    private void Start()
+    [RequireComponent(typeof(AudioSource))]
+    internal class PlayAudioEventOnAwake : MonoBehaviour
     {
-       eventBus.Publish<OnSFXPlay>(new OnSFXPlay(id, GetComponent<AudioSource>()));
+        [SerializeField] private EventBusSO eventBus;
+        [SerializeField] private AudioEventsID id;
+        [SerializeField] private float delay;
+        
+
+
+        public void Start()
+        {
+            StartCoroutine(PlayEvent());
+        }
+
+        private IEnumerator PlayEvent()
+        {
+            yield return new WaitForSeconds(delay);
+            eventBus.Publish<OnAudioEventPlay>(new OnAudioEventPlay(id, GetComponent<AudioSource>()));
+        }
     }
 }
-

@@ -1,4 +1,5 @@
-﻿using Audio.Enums;
+﻿using Assets.Scripts.Audio;
+using Audio.Enums;
 using System;
 using System.Collections.Generic;
 using UnityEngine;
@@ -11,7 +12,17 @@ public class AudioDB : ScriptableObject
     [SerializeField] private Dictionary<AudioEventsID, AudioEvent> eventList;
     [Header("For now you will have to select the enum options by int")]
     [Header("Remember to start by 0")]
-    [SerializeField] private Dictionary<AudioBankID,Dictionary<int, List<AudioClip>>> audioBanks;
+    [SerializeField] private Dictionary<AudioBankID, Dictionary<int, List<AudioClip>>> audioBanks;
+
+    public Dictionary<AudioBankID, AudioBank> BankList = new();
+
+    public void Initialize()
+    {
+        foreach (var (key, value) in audioBanks)
+        {
+            BankList.Add(key, new AudioBank(value));
+        }
+    }
 
     public Dictionary<SFXID, AudioClip> SfxList
     {
@@ -29,13 +40,7 @@ public class AudioDB : ScriptableObject
         }
     }
 
-    public Dictionary<AudioBankID, Dictionary<int, List<AudioClip>>> AudioBanks 
-    {
-        get
-        {
-            return audioBanks;
-        }
-    }
+    
 
     public Dictionary<AudioEventsID, AudioEvent> EventList
     {

@@ -43,10 +43,10 @@ MonoBehaviour:
         m_LocalSubgraphs: []
         m_LastKnownBounds:
           serializedVersion: 2
-          x: -177.6
-          y: 244.79999
-          width: 564
-          height: 173.6
+          x: -188
+          y: 254
+          width: 573.3334
+          height: 177.33334
         m_GraphElementMetaData:
         - m_Guid:
             m_Value0: 10250706539774300866
@@ -101,7 +101,7 @@ MonoBehaviour:
           serializedVersion: 2
           Hash: c252059049d3418e920847192afaf08a
         m_Version: 2
-        m_Position: {x: -177.63821, y: 244.5567}
+        m_Position: {x: -188.21822, y: 255.13672}
         m_Title: 
         m_Tooltip: 
         m_NodePreviewModel:

@@ -1,6 +1,6 @@
 ﻿namespace EventBuses
 {
-    public class OnInventoryCloseEvent : IEvent
+    public struct OnInventoryCloseEvent : IEvent
     {
         
     }

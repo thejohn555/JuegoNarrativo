@@ -8,7 +8,6 @@ namespace Audio.Enums
     public enum SoundOptions
     {
         Sequentially,
-        Concurrent,
         Random,
         Single
     }
@@ -48,15 +47,10 @@ namespace Audio.Enums
 
     public enum AudioBankID
     {
-        FloorBank
+        NULL,
+        FloorBank,
+        ItemBank
     }
 
     #endregion ID
-
-    public enum Floor
-    {
-        Wood,
-        Stone,
-        Grass
-    }
 }

@@ -1,16 +1,18 @@
-﻿using EventBuses;
+﻿using Audio.Enums;
+using EventBuses;
 using System;
 using System.Collections.Generic;
 using System.Text;
 
 
-public struct OnAudioVarChange<T> where T :  Enum, IEvent
+public struct OnAudioVarChange  :   IEvent
 {
-    public T value;
+    public AudioBankID id;
+    public int value;
 
-    public OnAudioVarChange(T value)
+    public OnAudioVarChange(AudioBankID id,int value)
     {
         this.value = value;
+        this.id = id;
     }
 }
-

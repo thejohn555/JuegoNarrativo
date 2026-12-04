@@ -4,6 +4,7 @@ using Unity.Jobs;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using Assets.CodingTools;
+using Assets.Scripts.EventBuses.Events;
 
 [CreateAssetMenu(fileName = "InputActionsSO", menuName = "Scriptable Objects/InputActionsSO")]
 public class InputActionsSO : ScriptableObject, NewInputActions.IGamePlayActions, NewInputActions.IUIActions, NewInputActions.IInventoryActions, NewInputActions.IGlobalActions
@@ -94,10 +95,14 @@ public class InputActionsSO : ScriptableObject, NewInputActions.IGamePlayActions
         {
             previousMap = currentMap;
             SwitchMap(null);
+            EventBus.Publish<OnSnapshotChange>(new OnSnapshotChange(new float[] { 1f, 0f}, 0));
+            Debug.Log("snapshotMenu");
         }
         else
         {
             SwitchMap(previousMap);
+            EventBus.Publish<OnSnapshotChange>(new OnSnapshotChange(new float[] { 0f, 1f },0));
+            Debug.Log("snapshotTabern");
         }
     }
 
