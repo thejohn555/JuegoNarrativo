@@ -203,6 +203,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UIManager
   transitionCanvasGroup: {fileID: 8527442019159758722}
   transitionDuration: 1
+  defaultCursorTexture: {fileID: 2800000, guid: de2b9318d84b34f4e9323685d5a71308, type: 3}
   levelScenesToFade:
   - TabernaGood
   - SecuenceIntroTaberna
+  - Garden

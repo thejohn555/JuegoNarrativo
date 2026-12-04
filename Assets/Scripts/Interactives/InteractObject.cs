@@ -8,7 +8,7 @@ namespace Interactives
 
         public override void Interact(GameObject interactor)
         {
-            Cursor.SetCursor(null, Vector2.zero, CursorMode.Auto);
+            UIManager.Instance.ResetDefaultCursor();
             if (BlueprintsEventManager.Instance == null) return;
                 BlueprintsEventManager.Instance.Raise(NodeTypes.Interactable, gameObject);
         }
