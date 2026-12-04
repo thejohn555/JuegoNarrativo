@@ -26,7 +26,7 @@ Transform:
   m_GameObject: {fileID: 2777657953124482764}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -1.77, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -43,11 +43,11 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: -3569144486214129213, guid: 9c51c8e119d73ea4dae4587e45e104a8, type: 2}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 0}
-  m_PlayOnAwake: 0
+  m_Resource: {fileID: 8300000, guid: e63f117561c997f40a74546b7ad2fb3f, type: 3}
+  m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1
-  Loop: 0
+  Loop: 1
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
@@ -176,3 +176,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
   eventBus: {fileID: 11400000, guid: 12dd33ac5088a19498397bad87f52e37, type: 2}
   audioDB: {fileID: 11400000, guid: fac582c3c05f38446ba7ac1e7d2197a5, type: 2}
+  snapshots:
+  - {fileID: 1938140746289608302, guid: 9c51c8e119d73ea4dae4587e45e104a8, type: 2}
+  - {fileID: 24500006, guid: 9c51c8e119d73ea4dae4587e45e104a8, type: 2}
+  audioMixer: {fileID: 24100000, guid: 9c51c8e119d73ea4dae4587e45e104a8, type: 2}

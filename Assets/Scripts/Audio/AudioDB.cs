@@ -14,7 +14,7 @@ public class AudioDB : ScriptableObject
     [Header("Remember to start by 0")]
     [SerializeField] private Dictionary<AudioBankID, Dictionary<int, List<AudioClip>>> audioBanks;
 
-    public Dictionary<AudioBankID, AudioBank> BankList;
+    public Dictionary<AudioBankID, AudioBank> BankList = new();
 
     public void Initialize()
     {
