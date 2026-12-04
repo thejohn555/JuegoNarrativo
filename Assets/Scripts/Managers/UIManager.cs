@@ -51,6 +51,10 @@ public class UIManager : Singleton<UIManager>
             Debug.Log("changingMusic");
             eventBus.Publish<OnMusicPlay>(new OnMusicPlay(Audio.Enums.MusicID.Tabern));
         }
+        else if(scene.name == "SequenceIntroTaberna")
+        {
+            eventBus.Publish<OnMusicPlay>(new OnMusicPlay(Audio.Enums.MusicID.Sequence));
+        }
            
         ResetDefaultCursor();
         if (levelScenesToFade.Contains(scene.name))

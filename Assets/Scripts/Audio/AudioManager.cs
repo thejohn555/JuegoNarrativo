@@ -42,6 +42,7 @@ public class AudioManager : Singleton<AudioManager>
         MusicSource.clip = audioDB.MusicList[args.musicClip];
         MusicSource.Play();
         StartCoroutine(Fader(3,MusicSource));
+        MusicSource.loop = true;
     }
 
     private void PlaySFX(OnSFXPlay args)

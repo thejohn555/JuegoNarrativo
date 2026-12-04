@@ -37,7 +37,8 @@ namespace Audio.Enums
     {
         NULL,
         Tabern,
-        MainMenu
+        MainMenu,
+        Sequence
     }
 
     public enum AudioEventsID
