@@ -7,6 +7,7 @@ using UnityEngine.EventSystems;
 using UnityEngine.UI;
 using UnityEngine.Serialization;
 using Player;
+using Assets.Scripts.EventBuses;
 
 namespace Interactives
 {
@@ -58,7 +59,7 @@ namespace Interactives
             {
                 if(soundType >= 0)
                 {
-                    main.EventBus.Publish<OnAudioVarChange>(new OnAudioVarChange(Audio.Enums.AudioBankID.NULL,soundType));
+                    //main.EventBus.Publish<OnSFXPlay>(new OnSFXPlay(Audio.Enums.AudioBankID.NULL,main.audioSource));
                 }
                 
             }

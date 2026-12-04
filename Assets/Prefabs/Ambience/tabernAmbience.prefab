@@ -57,7 +57,7 @@ AudioSource:
   Priority: 128
   DopplerLevel: 1
   MinDistance: 1
-  MaxDistance: 18
+  MaxDistance: 25.5
   Pan2D: 0
   rolloffMode: 0
   BypassEffects: 0
@@ -170,11 +170,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CustomSpatialVolume
   targetTransform: {fileID: 0}
-  maxDistance: 18
+  maxDistance: 25
   minDistance: 1
-  minVolume: 0.5
+  minVolume: 0.25
   maxVolume: 1
-  maxCutoff: 5000
+  maxCutoff: 2500
 --- !u!114 &7209775931127447554
 MonoBehaviour:
   m_ObjectHideFlags: 0

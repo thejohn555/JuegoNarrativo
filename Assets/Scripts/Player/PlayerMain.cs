@@ -12,6 +12,7 @@ namespace Player
         [SerializeField] private InputActionsSO inputReader;
         [SerializeField] public LayerMask whatIsClickable;
         [HideInInspector] public Animator animator;
+        [HideInInspector] public AudioSource audioSource;
 
         public PlayerMovementSystem MovementSystem { get; private set; }
 
