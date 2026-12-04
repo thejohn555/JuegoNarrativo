@@ -189,7 +189,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Outliner
   outlineColor: {r: 1, g: 1, b: 1, a: 1}
   interactionOutlineColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
-  outlineSprite: {fileID: 21300000, guid: 43d06f913a1d87e42aa86e4263250588, type: 3}
+  outlineSprite: {fileID: 21300000, guid: 93864045c6dd830469ac954127ec4dce, type: 3}
 --- !u!114 &1417669403614795217
 MonoBehaviour:
   m_ObjectHideFlags: 0
